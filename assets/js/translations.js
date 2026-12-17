@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Sofia & Mario Wedding — Multilingual Dictionary (EN, FR, ES, AR)
+   Sofia & Mario Wedding · Multilingual Dictionary (EN, FR, ES, AR)
    Default: EN
    ========================================================================== */
 
@@ -10,7 +10,7 @@ window.WEDDING_TRANSLATIONS = {
     nav_registry: "Registry",
     nav_lebanon: "Discover Lebanon",
     footer_note: "Thursday, 15 July 2027 · Ajaltoun & Dbayeh, Lebanon",
-    footer_living: "Living guide — details will continue to be updated closer to the wedding.",
+    footer_living: "Living guide: details will continue to be updated closer to the wedding.",
     btn_copy: "Copy",
     btn_copied: "Copied!",
     btn_whatsapp_mario: "WhatsApp Mario",
@@ -36,7 +36,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formal",
 
     p1_schedule_title: "Wedding Schedule",
-    p1_schedule_sub: "Current timeline — exact times are still TBC and will be confirmed in your official invitation.",
+    p1_schedule_sub: "Current timeline. Exact times are still TBC and will be confirmed in your official invitation.",
     p1_t1_time: "16:30",
     p1_t1_tag: "Ceremony · TBC",
     p1_t1_title: "Wedding Ceremony in Ajaltoun",
@@ -44,7 +44,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_t2_time: "18:00",
     p1_t2_tag: "Welcome Drink · TBC",
     p1_t2_title: "Welcome Drink in Dbayeh",
-    p1_t2_desc: "25 minutes south of Ajaltoun and 15 minutes north of Beirut. Gather by the sea/gardens to toast as sunset begins.",
+    p1_t2_desc: "25 minutes south of Ajaltoun and 15 minutes north of Beirut. Gather by the sea and gardens to toast as sunset begins.",
     p1_t3_time: "19:00",
     p1_t3_tag: "Dinner & Party · TBC",
     p1_t3_title: "Dinner & After-Party in Dbayeh",
@@ -52,13 +52,13 @@ window.WEDDING_TRANSLATIONS = {
     p1_t4_time: "16 July",
     p1_t4_tag: "Friday · Save the Date",
     p1_t4_title: "The Day-After Gathering",
-    p1_t4_desc: "There will most probably be a relaxed lunch/gathering on Friday, 16 July — please save the day too if you'd like to join!",
+    p1_t4_desc: "Join us for a relaxed afternoon and early dinner around 6 to 7 pm on Friday, 16 July. Please save the day too if you'd like to come!",
 
     p1_details_title: "Good to Know",
     p1_dress_title: "Dress Code: Formal",
     p1_dress_desc: "Summer formal attire for a warm Lebanese July evening. If you'd like any extra guidance on outfits or weather, just text Sofia on WhatsApp!",
     p1_transport_title: "Wedding Transportation",
-    p1_transport_desc: "We will share full transport and shuttle updates between the ceremony and reception in the official invitation.",
+    p1_transport_desc: "We will share full transport and shuttle updates between the ceremony and reception in the official invitation. If you don't have wedding transportation, please let us know so we can arrange it for you.",
     p1_rsvp_title: "Coming to Celebrate With Us?",
     p1_rsvp_desc: "To reserve your spot early, ask about flights or group guesthouses, or let us know you're coming, message Mario or Sofia directly on WhatsApp.",
 
@@ -83,7 +83,7 @@ window.WEDDING_TRANSLATIONS = {
     // Page 3: Discover Lebanon
     p3_eyebrow: "Guest Travel Guide",
     p3_title: "Discover Lebanon",
-    p3_lead: "Everything you need to know for your trip — practical tips, transport, where to stay, local food, and curated itineraries.",
+    p3_lead: "Everything you need to know for your trip: practical tips, transport, where to stay, local food, and curated itineraries.",
     subnav_story: "Our Story",
     subnav_practical: "General & Practical",
     subnav_transport: "Getting Around",
@@ -95,14 +95,14 @@ window.WEDDING_TRANSLATIONS = {
     // Story
     p3_story_title: "Dear Family & Friends",
     p3_story_p1: "We are so excited to welcome you to Lebanon for our wedding! This country holds a very special place in our hearts, and we couldn't imagine a more meaningful setting to celebrate this new chapter of our lives with you.",
-    p3_story_p2: "We chose Lebanon first because it is where our story began — the place where we met and fell in love. For Mario, it is his beloved home country, woven into his identity through its food, traditions, music, the sea and the mountains, and above all his family and friends.",
-    p3_story_p3: "For Sofia, Lebanon was a completely new world to discover by herself — until she met Mario on her very first day and he became her guide. Through him, she fell in love with the language, the food, the weather, the unmatched warmth and hospitality of the people — and ultimately, with him.",
-    p3_story_p4: "We want you to experience the true Lebanon beyond the headlines — its spirit, its joy, its beauty — and, we hope, fall in love with it just as we did.",
+    p3_story_p2: "We chose Lebanon first because it is where our story began, the place where we met and fell in love. For Mario, it is his beloved home country, woven into his identity through its food, traditions, music, the sea and the mountains, and above all his family and friends.",
+    p3_story_p3: "For Sofia, Lebanon was a completely new world to discover by herself, until she met Mario on her very first day and he became her guide. Through him, she fell in love with the language, the food, the weather, the unmatched warmth and hospitality of the people, and ultimately, with him.",
+    p3_story_p4: "We want you to experience the true Lebanon beyond the headlines: its spirit, its joy, its beauty, and we hope you fall in love with it just as we did.",
     p3_story_sig: "With love, Sofia & Mario",
 
     // Practical Info
     p3_prac_title: "General & Practical Information",
-    p3_prac_sub: "Essential things to sort out before you land — visas, cash, SIM cards, and summer basics.",
+    p3_prac_sub: "Essential things to sort out before you land: visas, cash, SIM cards, and summer basics.",
     p3_visa_badge: "Entry & Visas",
     p3_visa_title: "Visa Requirements",
     p3_visa_body: "Most nationalities receive a free 1-month visa on arrival (for example, French citizens simply get a passport stamp valid for one month at no cost). Check the official Lebanese General Security site or contact your local Lebanese embassy if in doubt.",
@@ -110,15 +110,15 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_cash_badge: "Money & Tipping",
     p3_cash_title: "USD Cash vs. Credit Cards",
-    p3_cash_body: "The national currency is the Lebanese Lira (LBP), and USD cash is accepted almost everywhere (except official government agencies). Most restaurants, fast-food chains, and shops accept credit cards, but definitely bring USD cash — normal bills plus a few smaller bills for taxis and small buys (you don't need loads of small bills). Avoid exchanging at the airport (worst rates); use city exchange offices or Western Union if needed. Tipping ~10% is expected at sit-down restaurants and bars.",
+    p3_cash_body: "The national currency is the Lebanese Lira (LBP), and USD cash is accepted almost everywhere (except official government agencies). Most restaurants, fast-food chains, and shops accept credit cards, but definitely bring USD cash: normal bills plus a few smaller bills for taxis and small buys (you don't need loads of small bills). Avoid exchanging at the airport (worst rates) and use city exchange offices if needed. Tipping ~10% is expected at sit-down restaurants and bars.",
 
     p3_sim_badge: "Connectivity",
     p3_sim_title: "SIM & eSIM Options",
-    p3_sim_body: "Lebanon's two local mobile operators are Alfa and Touch — local SIMs work well, though buying one sometimes requires a national ID/passport. A super easy alternative is getting an international eSIM (e.g. Airalo or Holafly) before flying. Remember: download and SMS-verify Allo Taxi BEFORE arriving if you won't have a Lebanese number!",
+    p3_sim_body: "Lebanon's two local mobile operators are Alfa and Touch. Local SIMs work well, though buying one sometimes requires a national ID or passport. A super easy alternative is getting an international eSIM (e.g. Simly) before flying. Remember: download and SMS-verify Allo Taxi BEFORE arriving if you won't have a Lebanese number!",
 
     p3_weather_badge: "July Weather & Dress",
     p3_weather_title: "Summer Heat, Dress & Water",
-    p3_weather_body: "Mid-July is hot and sunny on the coast (cooler in the mountains). Pack breathable summer clothes, swimwear, and sunglasses. Dress is relaxed like Europe (shorts, dresses, bikinis on beaches); sanctuaries like Harissa provide cover-up robes at the entrance. Never drink tap water or use it for tea/coffee — always use bottled water.",
+    p3_weather_body: "Mid-July is hot and sunny on the coast (cooler in the mountains). Pack breathable summer clothes, swimwear, and sunglasses. Dress is relaxed like Europe (shorts, dresses, bikinis on beaches); sanctuaries like Harissa provide cover-up robes at the entrance. Never drink tap water or use it for tea or coffee; always use bottled water.",
 
     p3_lang_badge: "Communication",
     p3_lang_title: "Languages Spoken",
@@ -126,33 +126,33 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_emerg_badge: "Safety & Contacts",
     p3_emerg_title: "Emergency Numbers",
-    p3_emerg_body: "140 — Lebanese Red Cross (Ambulance) · 125 — Civil Defense. Save your home country's Embassy number in your phone, and reach out to us anytime if you need help.",
+    p3_emerg_body: "140: Lebanese Red Cross (Ambulance) · 125: Civil Defense. Save your home country's Embassy number in your phone, and reach out to us anytime if you need help.",
 
     // Transport
     p3_trans_title: "Getting There & Getting Around",
     p3_trans_sub: "Flights into Beirut, why we recommend Allo Taxi over Uber, and tips for driving in Lebanon.",
     p3_flights_title: "Flying to Beirut (BEY)",
-    p3_flights_body: "Lebanon's main airport is Beirut–Rafic Hariri International Airport (BEY) just south of Beirut (a northern airport is under development and could be handy for Batroun/Byblos if open by summer 2027). From Europe, our top picks for reliability are Middle East Airlines (MEA — Paris, Amsterdam, Spain) and Turkish Airlines (via Istanbul). Other options include Transavia, Lufthansa, Pegasus, SAS, and Tarom.",
+    p3_flights_body: "Lebanon's main airport is Beirut Rafic Hariri International Airport (BEY) just south of Beirut (a northern airport is under development and could be handy for Batroun or Byblos if open by summer 2027). From Europe, our top picks for reliability are Middle East Airlines (MEA from Paris, Amsterdam, Spain) and Turkish Airlines (via Istanbul). Other options include Transavia, Lufthansa, Pegasus, SAS, and Tarom.",
 
     p3_apps_title: "Taxi Apps: Use Allo Taxi, Watch Out on Uber/Bolt",
     p3_apps_li1: "Allo Taxi (Recommended): Lebanon's most reliable ride app. Download and complete SMS verification BEFORE arriving in Lebanon (or with a Lebanese SIM).",
     p3_apps_li2: "Uber & Bolt (Caution): App prices don't reflect real local rates due to currency adjustments, so drivers will call or negotiate when arriving. Always agree on the exact price before getting in.",
-    p3_apps_li3: "Local Taxi Companies: Charbel Taxi, Bob Taxi, and Snow Taxi are often cheaper (~$15–$20 for a 50-min drive). Message them on WhatsApp with Google Maps pins (voice notes are common) and agree on the fare upfront. Pro tip: save a favorite driver's WhatsApp!",
-    p3_apps_li4: "Service (Red-Plate Shared Cabs): Honking cabs with red plates — cheap for short hops if you agree on the price before getting in (drivers mostly speak Lebanese Arabic / some French). Public buses exist but are hard to navigate.",
+    p3_apps_li3: "Local Taxi Companies: Charbel Taxi, Bob Taxi, and Snow Taxi are often cheaper (~$15 to $20 for a 50-min drive). Message them on WhatsApp with Google Maps pins (voice notes are common) and agree on the fare upfront. Pro tip: save a favorite driver's WhatsApp!",
+    p3_apps_li4: "Service (Red-Plate Shared Cabs): Honking cabs with red plates, cheap for short hops if you agree on the price before getting in (drivers mostly speak Lebanese Arabic and some French). Public buses exist but are hard to navigate.",
 
     p3_drive_title: "Car Rental, Traffic & Driving Tips",
-    p3_drive_li1: "Renting a Car (~$40–$50/day): The best way to explore freely. Book well in advance for busy July summer season (contact Mario for cheaper local rental options!).",
+    p3_drive_li1: "Renting a Car (~$40 to $50/day): The best way to explore freely. Book well in advance for busy July summer season (contact Mario for cheaper local rental options!).",
     p3_drive_li2: "Traffic & Loose Rules: Lebanon is small so distances are short, but summer traffic can be heavy and driving rules are quite loose. Message Mario for advice on typical traffic hours!",
-    p3_drive_li3: "Parking & Valet: Outside Beirut, street parking is easy. In cities, valet parking is common ($5–$10 USD) — quite expensive, so we usually skip valet and park ourselves.",
-    p3_drive_li4: "Checkpoints & Group Vans: Slow down at governorate checkpoints, roll down front & back windows, say hello, and turn on your interior dome light at night. For groups of 6–8, hiring a van + driver for 4–5 hours costs ~$200.",
+    p3_drive_li3: "Parking & Valet: Outside Beirut, street parking is easy. In cities, valet parking is common ($5 to $10 USD) and quite expensive, so we usually skip valet and park ourselves.",
+    p3_drive_li4: "Checkpoints & Group Vans: Slow down at governorate checkpoints, roll down front & back windows, say hello, and turn on your interior dome light at night. For groups of 6 to 8, hiring a van + driver for 4 to 5 hours costs ~$200.",
 
     // Where to Sleep
     p3_stay_title: "Where to Sleep",
-    p3_stay_sub: "Lebanon runs on charming guesthouses (maisons d'hôtes) and apartments rather than big chain hotels — find them on Airbnb, Instagram, or Booking.com.",
-    p3_stay_callout: "Summer Must-Have & Group Help: If you're staying in the city or along the coast in July, make sure your guesthouse has Air Conditioning! Traveling as a group? Reach out to us — we'd love to help you find lovely guesthouses at great prices.",
-    p3_stay_beirut_tag: "City & Nightlife · 15–25 min south of venues",
+    p3_stay_sub: "Lebanon runs on charming guesthouses (maisons d'hôtes) and apartments rather than big chain hotels. Find them on Airbnb, Instagram, or Booking.com.",
+    p3_stay_callout: "Summer Must-Have & Group Help: If you're staying in the city or along the coast in July, make sure your guesthouse has Air Conditioning! Traveling as a group? Reach out to us, and we'd love to help you find lovely guesthouses at great prices.",
+    p3_stay_beirut_tag: "City & Nightlife · 15 to 25 min south of venues",
     p3_stay_beirut_title: "Beirut: Gemmayzeh, Mar Mikhael & Achrafieh",
-    p3_stay_beirut_body: "Colorful heritage streets, great cafés, independent boutiques, restaurants, and Beirut's best nightlife — ideal if you want walkable city energy.",
+    p3_stay_beirut_body: "Colorful heritage streets, great cafés, independent boutiques, restaurants, and Beirut's best nightlife. Ideal if you want walkable city energy.",
     p3_stay_jounieh_tag: "Close to Venues & Cozy",
     p3_stay_jounieh_title: "Jounieh & Dbayeh Coast",
     p3_stay_jounieh_body: "Not far from Beirut, often more affordable, right below Ajaltoun and minutes from Dbayeh, with cute cozy streets and seaside views.",
@@ -162,16 +162,16 @@ window.WEDDING_TRANSLATIONS = {
 
     // Where to Eat
     p3_eat_title: "Where to Eat & Drink",
-    p3_eat_sub: "You are about to have some of the best food of your life — shared mezze tables, fresh coastal seafood, and street-corner manousheh.",
+    p3_eat_sub: "You are about to have some of the best food of your life: shared mezze tables, fresh coastal seafood, and street-corner manousheh.",
     p3_eat_callout: "Our Personal Local Picks: Great non-touristy spots depend heavily on where you stay and what you're craving! Message Mario or Sofia on WhatsApp with your area and preferences and we'll send our exact local favorites (plus our full curated July restaurant & beach club list closer to the date).",
     p3_eat_c1_title: "Mezze & Grill Classics",
-    p3_eat_c1_body: "Meals start with shared small plates — hummus, baba ghanoush, tabbouleh, fattoush — followed by shish taouk, kafta, kebbeh (the national dish), and fresh grilled fish. Golden rule: don't fill up on bread at the start or you'll miss the barbecue!",
+    p3_eat_c1_body: "Meals start with shared small plates (hummus, baba ghanoush, tabbouleh, fattoush) followed by shish taouk, kafta, kebbeh (the national dish), and fresh grilled fish. Golden rule: don't fill up on bread at the start or you'll miss the barbecue!",
     p3_eat_c2_title: "Street Food & Morning Staples",
-    p3_eat_c2_body: "Grab a fresh manousheh (zaatar, cheese, or lahme bi ajin), crispy falafel, shawarma, or saj wraps for around $5–$10. For sweets, try Tripoli baklava, warm knefeh in a sesame bun for breakfast, and stretchy Lebanese booza ice cream.",
+    p3_eat_c2_body: "Grab a fresh manousheh (zaatar, cheese, or lahme bi ajin), crispy falafel, shawarma, or saj wraps for around $5 to $10. For sweets, try Tripoli baklava, warm knefeh in a sesame bun for breakfast, and stretchy Lebanese booza ice cream.",
     p3_eat_c3_title: "Vineyards & Arak",
-    p3_eat_c3_body: "Lebanon has over 5,000 years of winemaking in the Bekaa Valley (Ksara, Kefraya, Massaya). Also try Arak — Lebanon's national anise spirit mixed with water and ice until it turns milky white.",
+    p3_eat_c3_body: "Lebanon has over 5,000 years of winemaking across the Bekaa Valley (Ksara, Kefraya, Massaya) and the hills of Batroun (such as Ixsir). Also try Arak, Lebanon's national anise spirit mixed with water and ice until it turns milky white.",
     p3_eat_c4_title: "Budget & Food Safety Tip",
-    p3_eat_c4_body: "Budget ~$10/day for street-food sandwiches, ~$50–$60 for sit-down restaurants, or ~$100/day on average. Because food regulations vary, stick to trusted recommendations — ask us anytime!",
+    p3_eat_c4_body: "Budget ~$10/day for street-food sandwiches, ~$50 to $60 for sit-down restaurants, or ~$100/day on average. Because food regulations vary, stick to trusted recommendations and ask us anytime!",
 
     // Explore & Itineraries
     p3_exp_title: "What to Do & Suggested Itineraries",
@@ -179,7 +179,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_exp_safety: "Travel Note (Dec 2026): Sadly, we do not recommend visiting the South (Saida / Tyre) at this time for safety reasons. Also an honest local tip: Tripoli has great old souks and baklava, though the city is quite run-down right now so skip it unless you have extra time.",
 
     tab_3d: "3 Days (Quick Trip)",
-    tab_7d: "5–7 Days (Highlights)",
+    tab_7d: "5 to 7 Days (Highlights)",
     tab_10d: "10+ Days (Deep Dive)",
 
     itin_3d_d1: "Day 1 (Wed, 14 July): Arrive in Beirut. Evening stroll along the Corniche, then outdoor dinner in Gemmayzeh or Mar Mikhael.",
@@ -187,36 +187,36 @@ window.WEDDING_TRANSLATIONS = {
     itin_3d_d3: "Day 3 (Fri, 16 July): Day-After Gathering + half-day trip to Harissa (panoramic cable car views) or Byblos / Batroun by the water.",
 
     itin_7d_d1: "Day 1 (Tue, 13 July): Arrive in Beirut. Explore Downtown and enjoy sunset drinks at Zaitunay Bay or Raouche.",
-    itin_7d_d2: "Day 2 (Wed, 14 July): Day trip north to Byblos & Batroun — ancient souks, seaside cafés, and fresh seafood.",
+    itin_7d_d2: "Day 2 (Wed, 14 July): Day trip north to Byblos & Batroun for ancient souks, seaside cafés, fresh seafood, and Batroun wineries like Ixsir.",
     itin_7d_d3: "Day 3 (Thu, 15 July): Wedding Day!",
     itin_7d_d4: "Day 4 (Fri, 16 July): Day-After Gathering!",
-    itin_7d_d5: "Day 5 (Sat, 17 July): Chouf Mountains — shaded Cedar reserve, Beiteddine Palace, and stone village of Deir el Qamar.",
+    itin_7d_d5: "Day 5 (Sat, 17 July): Chouf Mountains: shaded Cedar reserve, Beiteddine Palace, and the stone village of Deir el Qamar.",
     itin_7d_d6: "Day 6 (Sun, 18 July): Jeita Grotto + Harissa cable car from Jounieh, OR a vineyard tour & lunch in the Bekaa Valley.",
     itin_7d_d7: "Day 7 (Mon, 19 July): Cafés, shopping, and a final night out in Beirut.",
 
-    itin_10d_d1: "Days 1–2 (Mon–Tue): Beirut — guided Downtown walk (Phoenician wall & Roman ruins), National Museum, and nightlife.",
+    itin_10d_d1: "Days 1 & 2 (Mon & Tue): Beirut: guided Downtown walk (Phoenician wall & Roman ruins), National Museum, and nightlife.",
     itin_10d_d2: "Day 3 (Wed, 14 July): Jeita Grotto + Harissa + Byblos old port.",
     itin_10d_d3: "Day 4 (Thu, 15 July): Wedding Day!",
     itin_10d_d4: "Day 5 (Fri, 16 July): Day-After Gathering & relaxed evening.",
-    itin_10d_d5: "Day 6 (Sat, 17 July): Batroun — coastal boat trip, beach clubs, fresh lemonade, and sunset cocktails.",
-    itin_10d_d6: "Days 7–8 (Sun–Mon): Bekaa Valley — Baalbek's monumental Roman temples + wine tastings at Ksara, Kefraya, or Massaya.",
-    itin_10d_d7: "Day 9 (Tue): Chouf Mountains — Cedar forest hikes, Deir el Qamar & Beiteddine Palace.",
-    itin_10d_d8: "Days 10–11+: Qadisha Valley (UNESCO cliffside monasteries & hikes), paragliding over Jounieh, or extra beach club days.",
+    itin_10d_d5: "Day 6 (Sat, 17 July): Batroun: coastal boat trip, beach clubs, fresh lemonade, wineries in the Batroun hills (such as Ixsir), and sunset cocktails.",
+    itin_10d_d6: "Days 7 & 8 (Sun & Mon): Bekaa Valley: Baalbek's monumental Roman temples + wine tastings at Ksara, Kefraya, or Massaya.",
+    itin_10d_d7: "Day 9 (Tue): Chouf Mountains: Cedar forest hikes, Deir el Qamar & Beiteddine Palace.",
+    itin_10d_d8: "Days 10 & 11+: Qadisha Valley (UNESCO cliffside monasteries & hikes), paragliding over Jounieh, or extra beach club days.",
 
     p3_hi_beirut_t: "Beirut Highlights",
     p3_hi_beirut_b: "Walk the Corniche at sunset, explore Gemmayzeh & Mar Mikhael, take a guided Downtown history walk, and visit the National Museum (skip Sursock unless you love quick architecture stops).",
     p3_hi_coast_t: "North Coast & Caves",
-    p3_hi_coast_b: "Byblos (one of the world's oldest cities), Batroun (beaches, lemonade, laid-back bars), Jeita Grotto caves, and the Jounieh-to-Harissa cable car.",
+    p3_hi_coast_b: "Byblos (one of the world's oldest cities), Batroun (beaches, lemonade, laid-back bars, and scenic wineries like Ixsir), Jeita Grotto caves, and the Jounieh to Harissa cable car.",
     p3_hi_mtn_t: "Mountains, Ruins & Wine",
     p3_hi_mtn_b: "Chouf Cedar Reserve, Deir el Qamar & Beiteddine Palace, UNESCO Qadisha Valley monasteries, and Bekaa Valley's Baalbek temples & historic wineries.",
     p3_hi_beach_t: "Summer Beach Clubs",
-    p3_hi_beach_b: "Lebanese summer is all about the sea and mountains! From chilled family-friendly pools to lively coastal beach clubs — we'll share our favorite spots closer to July.",
+    p3_hi_beach_b: "Lebanese summer is all about the sea and mountains! From chilled family-friendly pools to lively coastal beach clubs, we'll share our favorite spots closer to July.",
 
     // Contact Strip
     p3_contact_title: "Need Local Advice, Restaurant Picks, or Traffic Tips?",
     p3_contact_sub: "Message us directly! Whether you want to know the best hour to drive north, find a group guesthouse, or get non-touristy dinner picks near where you stay, we're one WhatsApp away.",
     p3_mario_note: "Mario · Calls & WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · WhatsApp Only (+34 685 71 20 63)"
+    p3_sofia_note: "Sofia · WhatsApp Only (+31 6 11 03 87 71)"
   },
 
   fr: {
@@ -224,7 +224,7 @@ window.WEDDING_TRANSLATIONS = {
     nav_registry: "Liste de Mariage",
     nav_lebanon: "Découvrir le Liban",
     footer_note: "Jeudi 15 juillet 2027 · Ajaltoun & Dbayeh, Liban",
-    footer_living: "Guide évolutif — nous ajouterons encore plus de détails à l'approche du mariage.",
+    footer_living: "Guide évolutif : nous ajouterons encore plus de détails à l'approche du mariage.",
     btn_copy: "Copier",
     btn_copied: "Copié !",
     btn_whatsapp_mario: "WhatsApp Mario",
@@ -249,7 +249,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formelle",
 
     p1_schedule_title: "Programme du Mariage",
-    p1_schedule_sub: "Programme indicatif — les horaires définitifs seront confirmés dans le faire-part officiel.",
+    p1_schedule_sub: "Programme indicatif. Les horaires définitifs seront confirmés dans le faire-part officiel.",
     p1_t1_time: "16h30",
     p1_t1_tag: "Cérémonie · À confirmer",
     p1_t1_title: "Cérémonie à Ajaltoun",
@@ -265,13 +265,13 @@ window.WEDDING_TRANSLATIONS = {
     p1_t4_time: "16 juillet",
     p1_t4_tag: "Vendredi · À réserver",
     p1_t4_title: "Le lendemain du mariage",
-    p1_t4_desc: "Un déjeuner ou moment détente est prévu le vendredi 16 juillet — gardez aussi cette journée si vous souhaitez vous joindre à nous !",
+    p1_t4_desc: "Rejoignez-nous pour un moment détente en fin d'après-midi et un dîner tôt vers 18h à 19h le vendredi 16 juillet. Gardez aussi cette journée si vous souhaitez vous joindre à nous !",
 
     p1_details_title: "Bon à Savoir",
     p1_dress_title: "Code vestimentaire : Formel",
     p1_dress_desc: "Tenue habillée d'été pour une douce soirée de juillet au Liban. Pour tout conseil tenue ou météo, écrivez à Sofia sur WhatsApp !",
     p1_transport_title: "Transports le jour J",
-    p1_transport_desc: "Nous partagerons les détails logistiques et navettes entre la cérémonie et la réception dans le faire-part officiel.",
+    p1_transport_desc: "Nous partagerons les détails logistiques et navettes entre la cérémonie et la réception dans le faire-part officiel. Si vous n'avez pas de transport pour le mariage, prévenez-nous afin que nous puissions l'organiser pour vous.",
     p1_rsvp_title: "Vous venez fêter avec nous ?",
     p1_rsvp_desc: "Pour pré-réserver votre place, poser des questions sur les vols/hébergements ou confirmer votre venue, écrivez à Mario ou Sofia sur WhatsApp.",
 
@@ -294,7 +294,7 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_eyebrow: "Guide de Voyage",
     p3_title: "Découvrir le Liban",
-    p3_lead: "Tout ce qu'il faut pour préparer votre séjour — conseils pratiques, transports, hébergements, gastronomie locale et itinéraires.",
+    p3_lead: "Tout ce qu'il faut pour préparer votre séjour : conseils pratiques, transports, hébergements, gastronomie locale et itinéraires.",
     subnav_story: "Notre Histoire",
     subnav_practical: "Infos Pratiques",
     subnav_transport: "Se Déplacer",
@@ -305,8 +305,8 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_story_title: "Chers amis et chère famille",
     p3_story_p1: "Nous sommes tellement heureux de vous accueillir au Liban pour notre mariage ! Ce pays occupe une place immense dans nos cœurs et nous ne pouvions pas imaginer plus bel endroit pour célébrer ce nouveau chapitre avec vous.",
-    p3_story_p2: "Nous avons choisi le Liban parce que notre histoire y a commencé. Pour Mario, c'est son pays natal chéri — la cuisine, les traditions, la musique, la mer, la montagne et surtout sa famille et ses amis.",
-    p3_story_p3: "Pour Sofia, le Liban était un monde inconnu à découvrir seule — jusqu'à ce qu'elle rencontre Mario dès son premier jour et qu'il devienne son guide. Grâce à lui, elle est tombée amoureuse de la langue, du climat, de l'hospitalité unique des Libanais — et de lui.",
+    p3_story_p2: "Nous avons choisi le Liban parce que notre histoire y a commencé. Pour Mario, c'est son pays natal chéri : la cuisine, les traditions, la musique, la mer, la montagne et surtout sa famille et ses amis.",
+    p3_story_p3: "Pour Sofia, le Liban était un monde inconnu à découvrir seule, jusqu'à ce qu'elle rencontre Mario dès son premier jour et qu'il devienne son guide. Grâce à lui, elle est tombée amoureuse de la langue, du climat, de l'hospitalité unique des Libanais, et de lui.",
     p3_story_p4: "Nous voulons vous faire découvrir le vrai Liban, au-delà des gros titres : son énergie, sa joie et sa beauté.",
     p3_story_sig: "Avec amour, Sofia & Mario",
 
@@ -319,11 +319,11 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_cash_badge: "Argent & Pourboires",
     p3_cash_title: "Cash USD vs Carte Bancaire",
-    p3_cash_body: "La monnaie locale est la Livre Libanaise (LBP), mais le dollar américain (USD) en espèces est accepté presque partout (sauf administrations publiques). La plupart des restaurants et grands magasins acceptent la carte, mais prenez absolument du cash en USD — des coupures normales ainsi que quelques petites coupures pour les taxis (pas besoin d'en avoir trop). Évitez le change à l'aéroport. Prévoyez ~10 % de pourboire au restaurant ou au bar.",
+    p3_cash_body: "La monnaie locale est la Livre Libanaise (LBP), mais le dollar américain (USD) en espèces est accepté presque partout (sauf administrations publiques). La plupart des restaurants et grands magasins acceptent la carte, mais prenez absolument du cash en USD : des coupures normales ainsi que quelques petites coupures pour les taxis (pas besoin d'en avoir trop). Évitez le change à l'aéroport. Prévoyez ~10 % de pourboire au restaurant ou au bar.",
 
     p3_sim_badge: "Connexion",
     p3_sim_title: "Cartes SIM & eSIM",
-    p3_sim_body: "Les opérateurs locaux sont Alfa et Touch (une pièce d'identité/passeport peut être exigée). L'alternative la plus simple est d'acheter une eSIM (Airalo, Holafly...) avant de partir. Important : téléchargez et validez Allo Taxi par SMS AVANT d'atterrir !",
+    p3_sim_body: "Les opérateurs locaux sont Alfa et Touch (une pièce d'identité/passeport peut être exigée). L'alternative la plus simple est d'acheter une eSIM (par ex. Simly) avant de partir. Important : téléchargez et validez Allo Taxi par SMS AVANT d'atterrir !",
 
     p3_weather_badge: "Été & Tenue",
     p3_weather_title: "Chaleur, Tenues & Eau",
@@ -335,29 +335,29 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_emerg_badge: "Urgences",
     p3_emerg_title: "Numéros d'Urgence",
-    p3_emerg_body: "140 — Croix-Rouge libanaise (Ambulance) · 125 — Défense civile. Enregistrez aussi le numéro de votre ambassade et contactez-nous si besoin.",
+    p3_emerg_body: "140 : Croix-Rouge libanaise (Ambulance) · 125 : Défense civile. Enregistrez aussi le numéro de votre ambassade et contactez-nous si besoin.",
 
     p3_trans_title: "Transports & Déplacements",
     p3_trans_sub: "Vols vers Beyrouth, pourquoi privilégier Allo Taxi à Uber, et nos conseils de conduite.",
     p3_flights_title: "Arriver à Beyrouth (BEY)",
-    p3_flights_body: "L'aéroport principal est Beyrouth–Rafic Hariri (BEY) (un aéroport au nord est en projet pour 2027, pratique si vous logez vers Batroun/Byblos). Depuis l'Europe, MEA (Paris, Amsterdam, Espagne) et Turkish Airlines (via Istanbul) sont les plus fiables. Autres compagnies : Transavia, Lufthansa, Pegasus, SAS, Tarom.",
+    p3_flights_body: "L'aéroport principal est Beyrouth Rafic Hariri (BEY) (un aéroport au nord est en projet pour 2027, pratique si vous logez vers Batroun ou Byblos). Depuis l'Europe, MEA (Paris, Amsterdam, Espagne) et Turkish Airlines (via Istanbul) sont les plus fiables. Autres compagnies : Transavia, Lufthansa, Pegasus, SAS, Tarom.",
 
     p3_apps_title: "Applications & Taxis",
     p3_apps_li1: "Allo Taxi (Recommandé) : l'équivalent fiable d'Uber au Liban. Téléchargez-le et validez le SMS AVANT votre arrivée.",
     p3_apps_li2: "Uber & Bolt (Prudence) : les tarifs affichés ne suivent pas la réalité locale et les chauffeurs négocient souvent. Fixez toujours le prix avant de monter.",
-    p3_apps_li3: "Taxis locaux : Charbel Taxi, Bob Taxi, Snow Taxi (~15–20 $ pour 50 min). Écrivez-leur sur WhatsApp avec des points Google Maps et confirmez le tarif. Astuce : gardez le numéro d'un bon chauffeur sur WhatsApp !",
+    p3_apps_li3: "Taxis locaux : Charbel Taxi, Bob Taxi, Snow Taxi (~15 à 20 $ pour 50 min). Écrivez-leur sur WhatsApp avec des points Google Maps et confirmez le tarif. Astuce : gardez le numéro d'un bon chauffeur sur WhatsApp !",
     p3_apps_li4: "Service (plaques rouges) : taxis collectifs économiques pour de courts trajets (négociez le prix avant, arabe/un peu de français). Les bus publics sont difficiles à utiliser.",
 
     p3_drive_title: "Location de Voiture & Conduite",
-    p3_drive_li1: "Louer une voiture (~40–50 $/jour) : la meilleure liberté. Réservez tôt pour juillet (demandez à Mario pour des bons plans locaux).",
+    p3_drive_li1: "Louer une voiture (~40 à 50 $/jour) : la meilleure liberté. Réservez tôt pour juillet (demandez à Mario pour des bons plans locaux).",
     p3_drive_li2: "Trafic : le Liban est petit mais les embouteillages d'été sont fréquents et la conduite est très libre. Écrivez à Mario pour connaître les meilleurs horaires de route !",
-    p3_drive_li3: "Parking & Voiturier : facile hors de Beyrouth ; le voiturier coûte cher (5–10 $), nous préférons nous garer nous-mêmes.",
-    p3_drive_li4: "Barrages & Vans : ralentissez aux barrages militaires, baissez les vitres avant/arrière, saluez et allumez le plafonnier la nuit. Un van avec chauffeur (6–8 pers., 4–5h) coûte environ 200 $.",
+    p3_drive_li3: "Parking & Voiturier : facile hors de Beyrouth ; le voiturier coûte cher (5 à 10 $), nous préférons nous garer nous-mêmes.",
+    p3_drive_li4: "Barrages & Vans : ralentissez aux barrages militaires, baissez les vitres avant/arrière, saluez et allumez le plafonnier la nuit. Un van avec chauffeur (6 à 8 pers., 4 à 5h) coûte environ 200 $.",
 
     p3_stay_title: "Où Dormir",
     p3_stay_sub: "Au Liban, les maisons d'hôtes et Airbnb sont bien plus populaires que les grands hôtels (cherchez sur Airbnb, Instagram ou Booking).",
     p3_stay_callout: "Indispensable en juillet : vérifiez absolument que votre logement dispose de la CLIMATISATION en ville ou sur la côte ! Vous voyagez en groupe ? Contactez-nous, nous vous aiderons volontiers à trouver de belles maisons d'hôtes à bon prix.",
-    p3_stay_beirut_tag: "Ville & Sorties · 15–25 min au sud des lieux",
+    p3_stay_beirut_tag: "Ville & Sorties · 15 à 25 min au sud des lieux",
     p3_stay_beirut_title: "Beyrouth : Gemmayzeh, Mar Mikhael & Achrafieh",
     p3_stay_beirut_body: "Quartiers vivants et charmants avec cafés, bars, galeries et excellents restaurants accessibles à pied.",
     p3_stay_jounieh_tag: "Proche des lieux & Cosy",
@@ -369,22 +369,22 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_eat_title: "Où Manger & Boire",
     p3_eat_sub: "Préparez-vous à des repas inoubliables, entre grandes tablées de mezzés, poissons grillés et manouchés du matin.",
-    p3_eat_callout: "Nos adresses locales : les meilleurs restaurants hors des circuits touristiques dépendent de votre lieu de séjour ! Écrivez-nous sur WhatsApp selon votre quartier et vos envies — nous partagerons aussi notre liste complète avant juillet.",
+    p3_eat_callout: "Nos adresses locales : les meilleurs restaurants hors des circuits touristiques dépendent de votre lieu de séjour ! Écrivez-nous sur WhatsApp selon votre quartier et vos envies. Nous partagerons aussi notre liste complète avant juillet.",
     p3_eat_c1_title: "Mezzés & Grillades",
     p3_eat_c1_body: "Houmous, moutabbal, taboulé, fattouche, suivis de chich taouk, kafta, kebbé et poisson frais. Conseil d'or : ne vous remplissez pas de pain au début, gardez de la place pour le barbecue !",
     p3_eat_c2_title: "Street Food & Douceurs",
-    p3_eat_c2_body: "Manouché (zaatar, fromage, lahmé bi ajin), falafel, shawarma (~5–10 $). Côté sucré : baklava, knefé (dans un petit pain au sésame le matin !) et glace libanaise.",
+    p3_eat_c2_body: "Manouché (zaatar, fromage, lahmé bi ajin), falafel, shawarma (~5 à 10 $). Côté sucré : baklava, knefé (dans un petit pain au sésame le matin !) et glace libanaise.",
     p3_eat_c3_title: "Vignobles & Arak",
-    p3_eat_c3_body: "Plus de 5 000 ans de viticulture dans la Békaa (Ksara, Kefraya, Massaya). Goûtez aussi à l'Arak, servi avec de l'eau et des glaçons.",
+    p3_eat_c3_body: "Plus de 5 000 ans de viticulture dans la Békaa (Ksara, Kefraya, Massaya) et sur les collines de Batroun (comme Ixsir). Goûtez aussi à l'Arak, servi avec de l'eau et des glaçons.",
     p3_eat_c4_title: "Budget & Précaution",
-    p3_eat_c4_body: "Comptez ~10 $/jour en street-food, 50–60 $ au restaurant, ou ~100 $/jour en moyenne. Privilégiez les bonnes adresses recommandées — demandez-nous !",
+    p3_eat_c4_body: "Comptez ~10 $/jour en street-food, 50 à 60 $ au restaurant, ou ~100 $/jour en moyenne. Privilégiez les bonnes adresses recommandées, et demandez-nous !",
 
     p3_exp_title: "À Faire & Itinéraires Suggérés",
     p3_exp_sub: "Programmes adaptés autour du mariage le jeudi 15 juillet et du lendemain le vendredi 16 juillet.",
     p3_exp_safety: "Note de sécurité (Déc 2026) : par prudence, nous déconseillons actuellement Saïda et Tyr au sud. Et petit avis sincère : Tripoli a de beaux souks et baklavas, mais la ville est malheureusement peu entretenue, donc à garder seulement si vous avez beaucoup de temps.",
 
     tab_3d: "3 Jours (Express)",
-    tab_7d: "5–7 Jours (Essentiels)",
+    tab_7d: "5 à 7 Jours (Essentiels)",
     tab_10d: "10+ Jours (Grand Tour)",
 
     itin_3d_d1: "Jour 1 (Mer 14 juil.) : Arrivée à Beyrouth, balade sur la Corniche et dîner à Gemmayzeh / Mar Mikhael.",
@@ -392,35 +392,35 @@ window.WEDDING_TRANSLATIONS = {
     itin_3d_d3: "Jour 3 (Ven 16 juil.) : Déjeuner du lendemain + excursion à Harissa (téléphérique) ou Byblos / Batroun.",
 
     itin_7d_d1: "Jour 1 (Mar 13 juil.) : Arrivée à Beyrouth, centre-ville et coucher de soleil à Zaitunay Bay ou Raouché.",
-    itin_7d_d2: "Jour 2 (Mer 14 juil.) : Excursion au nord : Byblos et Batroun (vieux souks et fruits de mer).",
+    itin_7d_d2: "Jour 2 (Mer 14 juil.) : Excursion au nord : Byblos et Batroun (vieux souks, fruits de mer et domaines viticoles comme Ixsir).",
     itin_7d_d3: "Jour 3 (Jeu 15 juil.) : Jour du Mariage !",
     itin_7d_d4: "Jour 4 (Ven 16 juil.) : Lendemain du mariage !",
     itin_7d_d5: "Jour 5 (Sam 17 juil.) : Montagnes du Chouf : réserve des Cèdres, palais de Beiteddine et Deir el Qamar.",
     itin_7d_d6: "Jour 6 (Dim 18 juil.) : Grotte de Jeita + Harissa depuis Jounieh, OU dégustation de vins dans la Békaa.",
     itin_7d_d7: "Jour 7 (Lun 19 juil.) : Cafés, shopping et dernière soirée à Beyrouth.",
 
-    itin_10d_d1: "Jours 1–2 : Beyrouth (visite guidée du centre-ville, Musée national, vie nocturne).",
+    itin_10d_d1: "Jours 1 & 2 : Beyrouth (visite guidée du centre-ville, Musée national, vie nocturne).",
     itin_10d_d2: "Jour 3 (Mer 14 juil.) : Grotte de Jeita + Harissa + vieux port de Byblos.",
     itin_10d_d3: "Jour 4 (Jeu 15 juil.) : Jour du Mariage !",
     itin_10d_d4: "Jour 5 (Ven 16 juil.) : Lendemain du mariage & soirée détente.",
-    itin_10d_d5: "Jour 6 (Sam 17 juil.) : Batroun (bateau, beach clubs, limonade fraîche).",
-    itin_10d_d6: "Jours 7–8 : Vallée de la Békaa — temples romains de Baalbek et vignobles (Ksara, Kefraya, Massaya).",
+    itin_10d_d5: "Jour 6 (Sam 17 juil.) : Batroun (bateau, beach clubs, limonade fraîche et vignobles de Batroun comme Ixsir).",
+    itin_10d_d6: "Jours 7 & 8 : Vallée de la Békaa : temples romains de Baalbek et vignobles (Ksara, Kefraya, Massaya).",
     itin_10d_d7: "Jour 9 : Montagnes du Chouf (Cèdres, Deir el Qamar, Beiteddine).",
-    itin_10d_d8: "Jours 10–11+ : Vallée de la Qadisha (monastères UNESCO & randonnées), parapente à Jounieh ou plage.",
+    itin_10d_d8: "Jours 10 & 11+ : Vallée de la Qadisha (monastères UNESCO & randonnées), parapente à Jounieh ou plage.",
 
     p3_hi_beirut_t: "Beyrouth",
     p3_hi_beirut_b: "Corniche au coucher du soleil, Gemmayzeh & Mar Mikhael, visite guidée du centre-ville et Musée national.",
     p3_hi_coast_t: "Côte Nord & Grottes",
-    p3_hi_coast_b: "Byblos (cité millénaire), Batroun (plages et limonade), grotte de Jeita et téléphérique de Harissa.",
+    p3_hi_coast_b: "Byblos (cité millénaire), Batroun (plages, limonade et vignobles comme Ixsir), grotte de Jeita et téléphérique de Harissa.",
     p3_hi_mtn_t: "Montagnes, Histoire & Vins",
     p3_hi_mtn_b: "Cèdres du Chouf, Deir el Qamar, Beiteddine, vallée de la Qadisha, temples de Baalbek et vignobles de la Békaa.",
     p3_hi_beach_t: "Beach Clubs d'Été",
-    p3_hi_beach_b: "L'été libanais se vit entre mer et montagne — nous partagerons nos plages préférées avant juillet.",
+    p3_hi_beach_b: "L'été libanais se vit entre mer et montagne : nous partagerons nos plages préférées avant juillet.",
 
     p3_contact_title: "Besoin d'un restaurant local, d'un hébergement ou d'infos trafic ?",
     p3_contact_sub: "Écrivez-nous directement sur WhatsApp ! Selon votre quartier et vos envies, nous vous guiderons avec plaisir.",
     p3_mario_note: "Mario · Appels & WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · WhatsApp uniquement (+34 685 71 20 63)"
+    p3_sofia_note: "Sofia · WhatsApp uniquement (+31 6 11 03 87 71)"
   },
 
   es: {
@@ -428,7 +428,7 @@ window.WEDDING_TRANSLATIONS = {
     nav_registry: "Lista de Bodas",
     nav_lebanon: "Descubrir Líbano",
     footer_note: "Jueves, 15 de julio de 2027 · Ajaltoun y Dbayeh, Líbano",
-    footer_living: "Guía viva — iremos actualizando más recomendaciones al acercarse la fecha.",
+    footer_living: "Guía viva: iremos actualizando más recomendaciones al acercarse la fecha.",
     btn_copy: "Copiar",
     btn_copied: "¡Copiado!",
     btn_whatsapp_mario: "WhatsApp Mario",
@@ -453,7 +453,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formal",
 
     p1_schedule_title: "Programa de la Boda",
-    p1_schedule_sub: "Horarios orientativos — los tiempos exactos se confirmarán en la invitación oficial.",
+    p1_schedule_sub: "Horarios orientativos. Los tiempos exactos se confirmarán en la invitación oficial.",
     p1_t1_time: "16:30",
     p1_t1_tag: "Ceremonia · Por confirmar",
     p1_t1_title: "Ceremonia en Ajaltoun",
@@ -469,19 +469,19 @@ window.WEDDING_TRANSLATIONS = {
     p1_t4_time: "16 de julio",
     p1_t4_tag: "Viernes · Guarda el día",
     p1_t4_title: "Encuentro del día siguiente",
-    p1_t4_desc: "Seguramente haremos un almuerzo o plan relajado el viernes 16 de julio — ¡guarda ese día también si quieres sumarte!",
+    p1_t4_desc: "Acompáñanos en una tarde relajada con cena temprana sobre las 18:00 a 19:00 el viernes 16 de julio. ¡Guarda ese día también si quieres sumarte!",
 
     p1_details_title: "Información Útil",
     p1_dress_title: "Código de vestimenta: Formal",
     p1_dress_desc: "Etiqueta de verano para una cálida noche de julio en Líbano. Si quieres orientación sobre ropa o clima, escribe a Sofia por WhatsApp.",
     p1_transport_title: "Transporte el día de la boda",
-    p1_transport_desc: "Compartiremos los detalles de traslados entre la ceremonia y la recepción en la invitación oficial.",
+    p1_transport_desc: "Compartiremos los detalles de traslados entre la ceremonia y la recepción en la invitación oficial. Si no tienes transporte para la boda, avísanos para que podamos organizarlo para ti.",
     p1_rsvp_title: "¿Vienes a celebrarlo con nosotros?",
     p1_rsvp_desc: "Para confirmar tu asistencia, reservar con tiempo o consultar sobre vuelos y alojamiento, escríbenos directo por WhatsApp.",
 
     p2_eyebrow: "Lista de Bodas",
     p2_title: "Vuestra presencia es nuestro mejor regalo",
-    p2_lead: "No esperamos ninguna lista de bodas — realmente preferimos que vengáis a celebrarlo con nosotros a Líbano.",
+    p2_lead: "No esperamos ninguna lista de bodas; realmente preferimos que vengáis a celebrarlo con nosotros a Líbano.",
     p2_note_title: "Una nota nuestra",
     p2_note_p1: "El esfuerzo de viajar hasta Líbano para acompañarnos ese fin de semana ya lo significa todo. No sintáis ninguna obligación de hacer un regalo.",
     p2_note_p2: "Aun así, para quienes realmente insistan en colaborar con nuestro futuro juntos, os dejamos nuestros datos bancarios.",
@@ -510,7 +510,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_story_title: "Querida familia y amigos",
     p3_story_p1: "¡Qué ilusión daros la bienvenida a Líbano para nuestra boda! Este país ocupa un lugar enorme en nuestros corazones y no podíamos imaginar un escenario más especial para celebrar este nuevo capítulo.",
     p3_story_p2: "Elegimos Líbano porque aquí empezó nuestra historia. Para Mario es su tierra natal: su comida, tradiciones, música, mar y montaña, y sobre todo su familia y amigos.",
-    p3_story_p3: "Para Sofia era un mundo nuevo por descubrir sola, hasta que conoció a Mario en su primer día y se convirtió en su guía. A través de él se enamoró del idioma, la hospitalidad incomparable, el clima y la comida — y de él.",
+    p3_story_p3: "Para Sofia era un mundo nuevo por descubrir sola, hasta que conoció a Mario en su primer día y se convirtió en su guía. A través de él se enamoró del idioma, la hospitalidad incomparable, el clima, la comida y de él.",
     p3_story_p4: "Queremos que viváis el verdadero Líbano, más allá de las noticias: su alegría, su espíritu y su belleza.",
     p3_story_sig: "Con amor, Sofia y Mario",
 
@@ -523,11 +523,11 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_cash_badge: "Dinero y Propinas",
     p3_cash_title: "Efectivo en USD y Tarjetas",
-    p3_cash_body: "La moneda es la Libra Libanesa (LBP), pero el dólar (USD) en efectivo se acepta en casi todas partes (salvo organismos públicos). La mayoría de restaurantes y tiendas grandes aceptan tarjeta, pero lleva USD en efectivo — billetes normales y algunos pequeños para taxis (no hace falta traer muchísimos billetes pequeños). Evita cambiar en el aeropuerto. Se espera ~10% de propina en restaurantes y bares.",
+    p3_cash_body: "La moneda es la Libra Libanesa (LBP), pero el dólar (USD) en efectivo se acepta en casi todas partes (salvo organismos públicos). La mayoría de restaurantes y tiendas grandes aceptan tarjeta, pero lleva USD en efectivo: billetes normales y algunos pequeños para taxis (no hace falta traer muchísimos billetes pequeños). Evita cambiar en el aeropuerto. Se espera ~10% de propina en restaurantes y bares.",
 
     p3_sim_badge: "Conectividad",
     p3_sim_title: "SIM local y eSIM",
-    p3_sim_body: "Las operadoras locales son Alfa y Touch (a veces piden documento de identidad/pasaporte). Una opción comodísima es comprar una eSIM internacional (Airalo, Holafly...) antes del vuelo. ¡Recuerda descargar y verificar Allo Taxi por SMS ANTES de llegar!",
+    p3_sim_body: "Las operadoras locales son Alfa y Touch (a veces piden documento de identidad/pasaporte). Una opción comodísima es comprar una eSIM internacional (por ejemplo, Simly) antes del vuelo. ¡Recuerda descargar y verificar Allo Taxi por SMS ANTES de llegar!",
 
     p3_weather_badge: "Clima y Salud",
     p3_weather_title: "Verano, Vestimenta y Agua",
@@ -539,29 +539,29 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_emerg_badge: "Emergencias",
     p3_emerg_title: "Teléfonos de Emergencia",
-    p3_emerg_body: "140 — Cruz Roja Libanesa (Ambulancia) · 125 — Defensa Civil. Guarda el teléfono de tu embajada y llámanos o escríbenos si necesitas ayuda.",
+    p3_emerg_body: "140: Cruz Roja Libanesa (Ambulancia) · 125: Defensa Civil. Guarda el teléfono de tu embajada y llámanos o escríbenos si necesitas ayuda.",
 
     p3_trans_title: "Cómo Llegar y Moverse",
     p3_trans_sub: "Vuelos a Beirut, por qué usar Allo Taxi en lugar de Uber y consejos si alquilas coche.",
     p3_flights_title: "Volar a Beirut (BEY)",
-    p3_flights_body: "El aeropuerto principal es Beirut–Rafic Hariri (BEY) (hay otro en construcción al norte que podría ayudar si abre antes del verano de 2027). Desde Europa recomendamos MEA (París, Ámsterdam, España) y Turkish Airlines (vía Estambul) por fiabilidad; también vuelan Transavia, Lufthansa, Pegasus, SAS y Tarom.",
+    p3_flights_body: "El aeropuerto principal es Beirut Rafic Hariri (BEY) (hay otro en construcción al norte que podría ayudar si abre antes del verano de 2027). Desde Europa recomendamos MEA (París, Ámsterdam, España) y Turkish Airlines (vía Estambul) por fiabilidad; también vuelan Transavia, Lufthansa, Pegasus, SAS y Tarom.",
 
     p3_apps_title: "Apps y Taxis",
     p3_apps_li1: "Allo Taxi (Recomendada): funciona muy bien. Descárgala y verifica tu número por SMS ANTES de llegar a Líbano.",
     p3_apps_li2: "Uber y Bolt (Cuidado): los precios de la app no están actualizados con la lira y los conductores negocian al llegar. Acuerda siempre el precio antes de subir.",
-    p3_apps_li3: "Taxis locales: Charbel Taxi, Bob Taxi, Snow Taxi (~15–20 $ por 50 min). Escríbeles por WhatsApp con pines de Google Maps (es muy común enviar audios) y pacta el precio. Consejo: ¡guarda el WhatsApp de un buen conductor!",
+    p3_apps_li3: "Taxis locales: Charbel Taxi, Bob Taxi, Snow Taxi (~15 a 20 $ por 50 min). Escríbeles por WhatsApp con pines de Google Maps (es muy común enviar audios) y pacta el precio. Consejo: ¡guarda el WhatsApp de un buen conductor!",
     p3_apps_li4: "Service (matrícula roja): taxis compartidos económicos para trayectos cortos; acuerda el precio antes (hablan árabe libanés y algo de francés). Los autobuses públicos son difíciles de entender.",
 
     p3_drive_title: "Alquiler de Coche y Tráfico",
-    p3_drive_li1: "Alquilar coche (~40–50 $/día): da libertad total. Reserva con antelación para julio (pregunta a Mario por opciones locales más baratas).",
+    p3_drive_li1: "Alquilar coche (~40 a 50 $/día): da libertad total. Reserva con antelación para julio (pregunta a Mario por opciones locales más baratas).",
     p3_drive_li2: "Tráfico y conducción: Líbano es pequeño pero hay bastante tráfico en verano y pocas normas viales. ¡Escribe a Mario para saber las mejores horas para conducir!",
-    p3_drive_li3: "Aparcamiento y Valet: fuera de Beirut es fácil aparcar; en la ciudad el valet parking cuesta 5–10 $ USD, nosotros preferimos aparcar por nuestra cuenta.",
-    p3_drive_li4: "Controles y grupos: reduce la velocidad en controles militares, baja las ventanillas delanteras y traseras, saluda y enciende la luz interior de noche. Una furgoneta con conductor (6–8 personas, 4–5h) cuesta ~200 $.",
+    p3_drive_li3: "Aparcamiento y Valet: fuera de Beirut es fácil aparcar; en la ciudad el valet parking cuesta 5 a 10 $ USD, nosotros preferimos aparcar por nuestra cuenta.",
+    p3_drive_li4: "Controles y grupos: reduce la velocidad en controles militares, baja las ventanillas delanteras y traseras, saluda y enciende la luz interior de noche. Una furgoneta con conductor (6 a 8 personas, 4 a 5h) cuesta ~200 $.",
 
     p3_stay_title: "Dónde Dormir",
     p3_stay_sub: "En Líbano predominan las casas de huéspedes (maisons d'hôtes) y apartamentos en Airbnb, Instagram o Booking frente a los grandes hoteles.",
     p3_stay_callout: "Imprescindible en verano y grupos: si te alojas en ciudad o costa en julio, ¡asegúrate de tener Aire Acondicionado! Si viajáis en grupo, escríbenos y os ayudamos a buscar casas de huéspedes a buen precio.",
-    p3_stay_beirut_tag: "Ciudad y Ocio · 15–25 min al sur",
+    p3_stay_beirut_tag: "Ciudad y Ocio · 15 a 25 min al sur",
     p3_stay_beirut_title: "Beirut: Gemmayzeh, Mar Mikhael y Achrafieh",
     p3_stay_beirut_body: "Barrios con encanto, cafeterías, bares y los mejores restaurantes para recorrer a pie.",
     p3_stay_jounieh_tag: "Cerca de la boda y acogedor",
@@ -573,22 +573,22 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_eat_title: "Dónde Comer y Beber",
     p3_eat_sub: "Vas a probar una de las mejores gastronomías del mundo: mesas compartidas de mezze, pescado fresco y manousheh recién hecho.",
-    p3_eat_callout: "Nuestros sitios locales (sin turistadas): depende mucho de dónde te alojes. ¡Escríbenos por WhatsApp según tu zona y gustos y te pasamos nuestras recomendaciones favoritas (y nuestra lista completa antes de julio)!",
+    p3_eat_callout: "Nuestros sitios locales (sin turistadas): depende mucho de dónde te alojes. ¡Escríbenos por WhatsApp según tu zona y gustos y te pasamos nuestras recomendaciones favoritas y nuestra lista completa antes de julio!",
     p3_eat_c1_title: "Mezze y Parrilla",
     p3_eat_c1_body: "Hummus, baba ghanoush, tabbouleh, fattoush, seguidos de shish taouk, kafta, kebbeh y pescado en la costa. Regla de oro: ¡no te llenes de pan al principio o no llegarás a la barbacoa!",
     p3_eat_c2_title: "Comida Callejera y Dulces",
-    p3_eat_c2_body: "Manousheh (zaatar, queso o carne), falafel, shawarma (~5–10 $). Dulces: baklava, knefeh en panecillo para desayunar y helado libanés.",
+    p3_eat_c2_body: "Manousheh (zaatar, queso o carne), falafel, shawarma (~5 a 10 $). Dulces: baklava, knefeh en panecillo para desayunar y helado libanés.",
     p3_eat_c3_title: "Vinos y Arak",
-    p3_eat_c3_body: "Más de 5.000 años de tradición vinícola en el Valle de la Bekaa (Ksara, Kefraya, Massaya). Prueba también el Arak servido con agua y hielo.",
+    p3_eat_c3_body: "Más de 5.000 años de tradición vinícola en el Valle de la Bekaa (Ksara, Kefraya, Massaya) y en las colinas de Batroun (como Ixsir). Prueba también el Arak servido con agua y hielo.",
     p3_eat_c4_title: "Presupuesto y Consejo",
-    p3_eat_c4_body: "~10 $/día en comida callejera, ~50–60 $ en restaurantes, o ~100 $/día de media. Elige sitios fiables — ¡pregúntanos cuando quieras!",
+    p3_eat_c4_body: "~10 $/día en comida callejera, ~50 a 60 $ en restaurantes, o ~100 $/día de media. Elige sitios fiables y pregúntanos cuando quieras.",
 
     p3_exp_title: "Qué Hacer e Itinerarios Sugeridos",
     p3_exp_sub: "Rutas organizadas alrededor de la boda el jueves 15 de julio y la reunión del viernes 16.",
     p3_exp_safety: "Aviso (Dic 2026): por seguridad no recomendamos visitar el sur (Sidón/Saida y Tiro) por ahora. Consejo sincero: Trípoli tiene zocos y baklava famosos, pero está bastante descuidada, así que solo ve si te sobra mucho tiempo.",
 
     tab_3d: "3 Días (Escapada)",
-    tab_7d: "5–7 Días (Esenciales)",
+    tab_7d: "5 a 7 Días (Esenciales)",
     tab_10d: "10+ Días (Completo)",
 
     itin_3d_d1: "Día 1 (Mié 14 jul): Llegada a Beirut, paseo por la Corniche y cena en Gemmayzeh / Mar Mikhael.",
@@ -596,35 +596,35 @@ window.WEDDING_TRANSLATIONS = {
     itin_3d_d3: "Día 3 (Vie 16 jul): Encuentro del día siguiente + excursión a Harissa (teleférico) o Byblos / Batroun.",
 
     itin_7d_d1: "Día 1 (Mar 13 jul): Llegada a Beirut, centro histórico y atardecer en Zaitunay Bay o Raouche.",
-    itin_7d_d2: "Día 2 (Mié 14 jul): Excursión al norte: Byblos y Batroun (zocos y pescado frente al mar).",
+    itin_7d_d2: "Día 2 (Mié 14 jul): Excursión al norte: Byblos y Batroun (zocos, pescado frente al mar y bodegas como Ixsir).",
     itin_7d_d3: "Día 3 (Jue 15 jul): ¡Día de la Boda!",
     itin_7d_d4: "Día 4 (Vie 16 jul): ¡Encuentro del día siguiente!",
-    itin_7d_d5: "Día 5 (Sáb 17 jul): Montañas del Chouf — Reserva de Cedros, Palacio de Beiteddine y Deir el Qamar.",
+    itin_7d_d5: "Día 5 (Sáb 17 jul): Montañas del Chouf: Reserva de Cedros, Palacio de Beiteddine y Deir el Qamar.",
     itin_7d_d6: "Día 6 (Dom 18 jul): Gruta de Jeita + Harissa desde Jounieh, O bodegas en el Valle de la Bekaa.",
     itin_7d_d7: "Día 7 (Lun 19 jul): Cafés, compras y última noche en Beirut.",
 
-    itin_10d_d1: "Días 1–2: Beirut (paseo guiado por ruinas fenicias/romanas, Museo Nacional y vida nocturna).",
+    itin_10d_d1: "Días 1 y 2: Beirut (paseo guiado por ruinas fenicias/romanas, Museo Nacional y vida nocturna).",
     itin_10d_d2: "Día 3 (Mié 14 jul): Gruta de Jeita + Harissa + puerto de Byblos.",
     itin_10d_d3: "Día 4 (Jue 15 jul): ¡Día de la Boda!",
     itin_10d_d4: "Día 5 (Vie 16 jul): Día siguiente de la boda y tarde tranquila.",
-    itin_10d_d5: "Día 6 (Sáb 17 jul): Batroun (paseo en barco, beach clubs y limonada fresca).",
-    itin_10d_d6: "Días 7–8: Valle de la Bekaa — templos romanos de Baalbek y bodegas (Ksara, Kefraya, Massaya).",
+    itin_10d_d5: "Día 6 (Sáb 17 jul): Batroun (paseo en barco, beach clubs, limonada fresca y bodegas en las colinas de Batroun como Ixsir).",
+    itin_10d_d6: "Días 7 y 8: Valle de la Bekaa: templos romanos de Baalbek y bodegas (Ksara, Kefraya, Massaya).",
     itin_10d_d7: "Día 9: Montañas del Chouf (Cedros, Deir el Qamar y Beiteddine).",
-    itin_10d_d8: "Días 10–11+: Valle de Qadisha (monasterios UNESCO y senderismo), parapente en Jounieh o días de playa.",
+    itin_10d_d8: "Días 10 y 11+: Valle de Qadisha (monasterios UNESCO y senderismo), parapente en Jounieh o días de playa.",
 
     p3_hi_beirut_t: "Lo mejor de Beirut",
     p3_hi_beirut_b: "Corniche al atardecer, Gemmayzeh y Mar Mikhael, paseo guiado por el centro y Museo Nacional.",
     p3_hi_coast_t: "Costa Norte y Cuevas",
-    p3_hi_coast_b: "Byblos (ciudad milenaria), Batroun (playas y bares), Gruta de Jeita y teleférico a Harissa.",
+    p3_hi_coast_b: "Byblos (ciudad milenaria), Batroun (playas, bares y bodegas como Ixsir), Gruta de Jeita y teleférico a Harissa.",
     p3_hi_mtn_t: "Montañas, Ruinas y Vino",
     p3_hi_mtn_b: "Cedros del Chouf, Deir el Qamar, Beiteddine, Valle de Qadisha, Baalbek y bodegas de la Bekaa.",
     p3_hi_beach_t: "Beach Clubs de Verano",
-    p3_hi_beach_b: "El verano libanés es mar y montaña — compartiremos nuestros clubes favoritos más cerca de julio.",
+    p3_hi_beach_b: "El verano libanés es mar y montaña: compartiremos nuestros clubes favoritos más cerca de julio.",
 
     p3_contact_title: "¿Necesitas consejos locales, restaurantes o info de tráfico?",
     p3_contact_sub: "¡Escríbenos directo por WhatsApp! Te ayudamos encantados según dónde te alojes.",
     p3_mario_note: "Mario · Llamadas y WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · Solo WhatsApp (+34 685 71 20 63)"
+    p3_sofia_note: "Sofia · Solo WhatsApp (+31 6 11 03 87 71)"
   },
 
   ar: {
@@ -632,7 +632,7 @@ window.WEDDING_TRANSLATIONS = {
     nav_registry: "هدية الزفاف",
     nav_lebanon: "اكتشف لبنان",
     footer_note: "الخميس ١٥ تموز ٢٠٢٧ · عجلتون وضبيه، لبنان",
-    footer_living: "دليل متجدد — سنضيف المزيد من التوصيات مع اقتراب موعد الزفاف.",
+    footer_living: "دليل متجدد: سنضيف المزيد من التوصيات مع اقتراب موعد الزفاف.",
     btn_copy: "نسخ",
     btn_copied: "تم النسخ!",
     btn_whatsapp_mario: "واتساب ماريو",
@@ -657,7 +657,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "رسمي (Formal)",
 
     p1_schedule_title: "برنامج يوم الزفاف",
-    p1_schedule_sub: "التوقيت المبدئي — سيتم تأكيد المواعيد النهائية في الدعوة الرسمية.",
+    p1_schedule_sub: "التوقيت المبدئي. سيتم تأكيد المواعيد النهائية في الدعوة الرسمية.",
     p1_t1_time: "١٦:٣٠",
     p1_t1_tag: "مراسم الزفاف · مبدئي",
     p1_t1_title: "الإكليل في عجلتون",
@@ -673,19 +673,19 @@ window.WEDDING_TRANSLATIONS = {
     p1_t4_time: "١٦ تموز",
     p1_t4_tag: "الجمعة · احفظوا اليوم",
     p1_t4_title: "لقاء اليوم التالي",
-    p1_t4_desc: "نخطط لغداء أو لقاء مريح يوم الجمعة ١٦ تموز — احفظوا هذا اليوم أيضاً إذا رغبتم بالانضمام إلينا!",
+    p1_t4_desc: "انضموا إلينا بعد الظهر لعشاء مبكر ومريح حوالي الساعة ٦ إلى ٧ مساءً يوم الجمعة ١٦ تموز. احفظوا هذا اليوم أيضاً إذا رغبتم بالحضور!",
 
     p1_details_title: "معلومات تهمّكم",
     p1_dress_title: "اللباس: رسمي (Formal)",
     p1_dress_desc: "أزياء صيفية أنيقة تناسب أمسيات تموز الدافئة في لبنان. لأي استفسار عن الملابس أو الطقس تواصلوا مع صوفيا عبر واتساب.",
     p1_transport_title: "المواصلات يوم الزفاف",
-    p1_transport_desc: "سنوافيكم بتفاصيل التنقل والحافلات بين الإكليل ومكان السهرة في الدعوة الرسمية.",
+    p1_transport_desc: "سنوافيكم بتفاصيل التنقل والحافلات بين الإكليل ومكان السهرة في الدعوة الرسمية. وإذا لم يكن لديكم وسيلة نقل لحضور الزفاف، أخبرونا مسبقاً لنرتّبها لكم.",
     p1_rsvp_title: "هل أنتم قادمون للاحتفال معنا؟",
     p1_rsvp_desc: "لتأكيد حضوركم باكراً أو الاستفسار عن الرحلات والإقامة الجماعية، راسلوا ماريو أو صوفيا مباشرةً عبر واتساب.",
 
     p2_eyebrow: "هدية الزفاف",
     p2_title: "حضوركم هو أجمل هدية",
-    p2_lead: "لا نتوقع أي لائحة هدايا — أمنيتنا الحقيقية هي أن تأتوا وتشاركونا الفرحة في لبنان.",
+    p2_lead: "لا نتوقع أي لائحة هدايا، فأمنيتنا الحقيقية هي أن تأتوا وتشاركونا الفرحة في لبنان.",
     p2_note_title: "كلمة من القلب",
     p2_note_p1: "سفركم ومجيئكم إلى لبنان للاحتفال معنا يعني لنا الكثير، ولا داعي لأي التزام بهدية.",
     p2_note_p2: "ولكن لمن يصرّون على المساهمة في بدايتنا الجديدة معاً، نضع تفاصيل الحساب المصرفي أدناه.",
@@ -714,8 +714,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_story_title: "عائلتنا وأصدقاءنا الأعزاء",
     p3_story_p1: "متحمسون جداً للترحيب بكم في لبنان لحضور زفافنا! يحتل هذا البلد مكانة خاصة جداً في قلوبنا، ولا يمكننا تخيّل مكان أعمق معنى لنحتفل فيه معكم ببداية فصلنا الجديد.",
     p3_story_p2: "اخترنا لبنان أولاً لأنه المكان الذي بدأت فيه قصتنا. بالنسبة لماريو، هو وطنه الحبيب بكل ما فيه من طعام وتقاليد وموسيقى وبحر وجبل، وقبل كل شيء عائلته وأصدقاؤه.",
-    p3_story_p3: "أما لصوفيا، فكان لبنان عالماً جديداً تماماً أتت لاكتشافه وحدها، إلى أن التقت بماريو في يومها الأول وأصبح دليلها. ومن خلاله أحبت اللغة والطعام والطقس ودفء الناس وكرم ضيافتهم — وأحبته هو.",
-    p3_story_p4: "أردنا أن تعيشوا لبنان الحقيقي بعيداً عن الأخبار: روحه، فرحه، وجماله — ونأمل أن تقعوا في حبه كما فعلنا نحن.",
+    p3_story_p3: "أما لصوفيا، فكان لبنان عالماً جديداً تماماً أتت لاكتشافه وحدها، إلى أن التقت بماريو في يومها الأول وأصبح دليلها. ومن خلاله أحبت اللغة والطعام والطقس ودفء الناس وكرم ضيافتهم، وأحبته هو.",
+    p3_story_p4: "أردنا أن تعيشوا لبنان الحقيقي بعيداً عن الأخبار: روحه، فرحه، وجماله، ونأمل أن تقعوا في حبه كما فعلنا نحن.",
     p3_story_sig: "مع كل الحب، صوفيا وماريو",
 
     p3_prac_title: "معلومات عامة ونصائح عملية",
@@ -727,15 +727,15 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_cash_badge: "المال والإكرامية",
     p3_cash_title: "الدولار النقدي والبطاقات",
-    p3_cash_body: "العملة الوطنية هي الليرة اللبنانية، لكن الدولار الأمريكي نقداً مقبول في كل مكان تقريباً (باستثناء الدوائر الرسمية). معظم المطاعم والمتاجر تقبل البطاقات، ولكن احملوا معكم دولاراً نقدياً — أوراقاً عادية وبعض الفئات الصغيرة لسيارات الأجرة (لا حاجة لكميات كبيرة من الفئات الصغيرة). تجنبوا الصرافة في المطار. الإكرامية المتوقعة في المطاعم حوالي ١٠٪.",
+    p3_cash_body: "العملة الوطنية هي الليرة اللبنانية، لكن الدولار الأمريكي نقداً مقبول في كل مكان تقريباً (باستثناء الدوائر الرسمية). معظم المطاعم والمتاجر تقبل البطاقات، ولكن احملوا معكم دولاراً نقدياً: أوراقاً عادية وبعض الفئات الصغيرة لسيارات الأجرة (لا حاجة لكميات كبيرة من الفئات الصغيرة). تجنبوا الصرافة في المطار. الإكرامية المتوقعة في المطاعم حوالي ١٠٪.",
 
     p3_sim_badge: "الاتصالات والإنترنت",
     p3_sim_title: "خطوط الهاتف و eSIM",
-    p3_sim_body: "الشركتان المحليتان هما ألفا (Alfa) وتاتش (Touch)، وقد يُطلب إبراز هوية وطنية أو جواز سفر عند الشراء. البديل الأسهل هو شراء eSIM قبل السفر (مثل Airalo أو Holafly). تنبيه مهم: حمّلوا تطبيق Allo Taxi وفعّلوا رمز الـ SMS قبل الوصول إلى لبنان!",
+    p3_sim_body: "الشركتان المحليتان هما ألفا (Alfa) وتاتش (Touch)، وقد يُطلب إبراز هوية وطنية أو جواز سفر عند الشراء. البديل الأسهل هو شراء eSIM قبل السفر (مثل Simly). تنبيه مهم: حمّلوا تطبيق Allo Taxi وفعّلوا رمز الـ SMS قبل الوصول إلى لبنان!",
 
     p3_weather_badge: "الطقس والمياه",
     p3_weather_title: "طقس تموز، اللباس والمياه",
-    p3_weather_body: "منتصف تموز حار ومشمس على الساحل وألطف في الجبال. أحضروا ملابس صيفية خفيفة وملابس سباحة؛ اللباس مريح وحرّ كأوروبا (تُقدَّم أردية عند دخول المزارات الدينية مثل حريصا). لا تشربوا أبداً مياه الصنبور ولا تستخدموها للشاي والقهوة — اعتمدوا المياه المعبأة دائماً.",
+    p3_weather_body: "منتصف تموز حار ومشمس على الساحل وألطف في الجبال. أحضروا ملابس صيفية خفيفة وملابس سباحة؛ اللباس مريح وحرّ كأوروبا (تُقدَّم أردية عند دخول المزارات الدينية مثل حريصا). لا تشربوا أبداً مياه الصنبور ولا تستخدموها للشاي والقهوة، واعتمدوا المياه المعبأة دائماً.",
 
     p3_lang_badge: "اللغة",
     p3_lang_title: "اللغات المحكية",
@@ -743,7 +743,7 @@ window.WEDDING_TRANSLATIONS = {
 
     p3_emerg_badge: "الطوارئ",
     p3_emerg_title: "أرقام الطوارئ",
-    p3_emerg_body: "١٤٠ — الصليب الأحمر اللبناني (إسعاف) · ١٢٥ — الدفاع المدني. احفظوا رقم سفارتكم، وتواصلوا معنا في أي وقت.",
+    p3_emerg_body: "١٤٠: الصليب الأحمر اللبناني (إسعاف) · ١٢٥: الدفاع المدني. احفظوا رقم سفارتكم، وتواصلوا معنا في أي وقت.",
 
     p3_trans_title: "الوصول والتنقل داخل لبنان",
     p3_trans_sub: "الرحلات إلى بيروت، لماذا ننصح بـ Allo Taxi بدل أوبر، ونصائح القيادة.",
@@ -753,19 +753,19 @@ window.WEDDING_TRANSLATIONS = {
     p3_apps_title: "تطبيقات التاكسي والمواصلات",
     p3_apps_li1: "Allo Taxi (الأفضل): التطبيق الأكثر موثوقية. حمّلوه وأتمّوا تفعيل رسالة SMS قبل السفر.",
     p3_apps_li2: "Uber و Bolt (تنبيه): الأسعار في التطبيق لا تعكس الواقع، وقد يتصل السائق للتفاوض. اتفقوا دائماً على السعر قبل الركوب.",
-    p3_apps_li3: "شركات التاكسي المحلية: شربل تاكسي، بوب تاكسي، سنو تاكسي (أرخص، ~١٥–٢٠ دولاراً لمشوار ٥٠ دقيقة). راسلوهم على واتساب مع موقع غوغل مابس واتفقوا على السعر مسبقاً.",
-    p3_apps_li4: "السرفيس (اللوحة الحمراء): سيارات أجرة مشتركة رخيصة للمسافات القصيرة — اتفقوا على السعر قبل الصعود. الباصات العامة يصعب التنقل عبرها للزوار.",
+    p3_apps_li3: "شركات التاكسي المحلية: شربل تاكسي، بوب تاكسي، سنو تاكسي (أرخص، ~١٥ إلى ٢٠ دولاراً لمشوار ٥٠ دقيقة). راسلوهم على واتساب مع موقع غوغل مابس واتفقوا على السعر مسبقاً.",
+    p3_apps_li4: "السرفيس (اللوحة الحمراء): سيارات أجرة مشتركة رخيصة للمسافات القصيرة، فاتفقوا على السعر قبل الصعود. الباصات العامة يصعب التنقل عبرها للزوار.",
 
     p3_drive_title: "استئجار سيارة ونصائح القيادة",
-    p3_drive_li1: "استئجار سيارة (~٤٠–٥٠ دولاراً باليوم): أفضل وسيلة للحرية. احجزوا باكراً لموسم الصيف (تواصلوا مع ماريو لخيارات أوفر).",
+    p3_drive_li1: "استئجار سيارة (~٤٠ إلى ٥٠ دولاراً باليوم): أفضل وسيلة للحرية. احجزوا باكراً لموسم الصيف (تواصلوا مع ماريو لخيارات أوفر).",
     p3_drive_li2: "زحمة السير: لبنان بلد صغير والمسافات قصيرة، لكن زحمة الصيف كثيفة وقوانين السير مرنة جداً. اسألوا ماريو عن أفضل أوقات القيادة!",
-    p3_drive_li3: "ركن السيارة والفاليه: خارج بيروت الركن سهل؛ داخل المدينة الفاليه مكلف (٥–١٠ دولارات) لذا نفضل ركن السيارة بأنفسنا.",
-    p3_drive_li4: "الحواجز والمجموعات: خففوا السرعة عند الحواجز الأمنية، أنزلوا الزجاج الأمامي والخلفي، وأضيئوا نور السيارة الداخلي ليلاً. لمجموعات ٦–٨ أشخاص، استئجار فان مع سائق (٤–٥ ساعات) يكلف حوالي ٢٠٠ دولار.",
+    p3_drive_li3: "ركن السيارة والفاليه: خارج بيروت الركن سهل؛ داخل المدينة الفاليه مكلف (٥ إلى ١٠ دولارات) لذا نفضل ركن السيارة بأنفسنا.",
+    p3_drive_li4: "الحواجز والمجموعات: خففوا السرعة عند الحواجز الأمنية، أنزلوا الزجاج الأمامي والخلفي، وأضيئوا نور السيارة الداخلي ليلاً. لمجموعات ٦ إلى ٨ أشخاص، استئجار فان مع سائق (٤ إلى ٥ ساعات) يكلف حوالي ٢٠٠ دولار.",
 
     p3_stay_title: "أماكن السكن",
     p3_stay_sub: "بيوت الضيافة والشقق عبر Airbnb وإنستغرام وBooking أكثر انتشاراً وتميزاً من الفنادق التقليدية.",
     p3_stay_callout: "ملاحظة مهمة للصيف والمجموعات: في المدينة والساحل خلال تموز، تأكدوا من وجود مكيّف هواء (AC) في مكان الإقامة! وإذا كنتم مجموعة، راسلونا لنساعدكم في إيجاد بيوت ضيافة جميلة بأسعار مناسبة.",
-    p3_stay_beirut_tag: "المدينة والحياة الليلية · ١٥–٢٥ دقيقة جنوباً",
+    p3_stay_beirut_tag: "المدينة والحياة الليلية · ١٥ إلى ٢٥ دقيقة جنوباً",
     p3_stay_beirut_title: "بيروت: الجميزة، مار مخايل والأشرفية",
     p3_stay_beirut_body: "شوارع تراثية حيوية، مقاهٍ، مطاعم وأجمل سهرات بيروت سيراً على الأقدام.",
     p3_stay_jounieh_tag: "قريبة من الزفاف ودافئة",
@@ -781,18 +781,18 @@ window.WEDDING_TRANSLATIONS = {
     p3_eat_c1_title: "المازة والمشاوي",
     p3_eat_c1_body: "حمص، متبل، تبولة، فتوش، يليها شيش طاووق وكفتة وكبة وسمك طازج. نصيحة ذهبية: لا تشبعوا من الخبز في البداية لتستمتعوا بالمشاوي!",
     p3_eat_c2_title: "أكل الشارع والحلويات",
-    p3_eat_c2_body: "مناقيش زعتر وجبنة ولحم بعجين، فلافل وشاورما (~٥–١٠ دولارات). للتحلية: بقلاوة، كنافة بالجبن على الفطور، وبوظة لبنانية.",
+    p3_eat_c2_body: "مناقيش زعتر وجبنة ولحم بعجين، فلافل وشاورما (~٥ إلى ١٠ دولارات). للتحلية: بقلاوة، كنافة بالجبن على الفطور، وبوظة لبنانية.",
     p3_eat_c3_title: "النبيذ والعرق اللبناني",
-    p3_eat_c3_body: "أكثر من ٥٠٠٠ سنة من صناعة النبيذ في البقاع (كسارة، كفريا، مسايا). وجربوا العرق اللبناني مع الماء والثلج.",
+    p3_eat_c3_body: "أكثر من ٥٠٠٠ سنة من صناعة النبيذ في البقاع (كسارة، كفريا، مسايا) وتلال البترون (مثل إكسير Ixsir). وجربوا العرق اللبناني مع الماء والثلج.",
     p3_eat_c4_title: "الميزانية ونصيحة غذائية",
-    p3_eat_c4_body: "حوالي ١٠ دولارات يومياً للسندويشات، ٥٠–٦٠ دولاراً للمطاعم، أو ١٠٠ دولار كمعدل يومي. اختاروا الأماكن الموثوقة — اسألونا دائماً!",
+    p3_eat_c4_body: "حوالي ١٠ دولارات يومياً للسندويشات، ٥٠ إلى ٦٠ دولاراً للمطاعم، أو ١٠٠ دولار كمعدل يومي. اختاروا الأماكن الموثوقة، واسألونا دائماً!",
 
     p3_exp_title: "أماكن للزيارة وبرامج مقترحة",
     p3_exp_sub: "جداول مقترحة تتمحور حول يوم الزفاف الخميس ١٥ تموز ولقاء الجمعة ١٦ تموز.",
     p3_exp_safety: "ملاحظة سلامة (كانون الأول ٢٠٢٦): لا ننصح حالياً بزيارة الجنوب (صيدا وصور) لأسباب أمنية. وملاحظة صريحة عن طرابلس: تشتهر بالأسواق القديمة والبقلاوة لكنها مهملة حالياً، لذا زوروها فقط إذا كان لديكم وقت إضافي كبير.",
 
     tab_3d: "٣ أيام (سريعة)",
-    tab_7d: "٥–٧ أيام (أبرز المعالم)",
+    tab_7d: "٥ إلى ٧ أيام (أبرز المعالم)",
     tab_10d: "١٠+ أيام (جولة شاملة)",
 
     itin_3d_d1: "اليوم ١ (الأربعاء ١٤ تموز): الوصول إلى بيروت، مشوار على الكورنيش وعشاء في الجميزة أو مار مخايل.",
@@ -800,34 +800,34 @@ window.WEDDING_TRANSLATIONS = {
     itin_3d_d3: "اليوم ٣ (الجمعة ١٦ تموز): لقاء اليوم التالي + جولة إلى حريصا (التلفريك) أو جبيل / البترون.",
 
     itin_7d_d1: "اليوم ١ (الثلاثاء ١٣ تموز): الوصول لبيروت، وسط المدينة وغروب الشمس في زيتونة باي أو الروشة.",
-    itin_7d_d2: "اليوم ٢ (الأربعاء ١٤ تموز): رحلة شمالاً إلى جبيل والبترون (الأسواق القديمة والمأكولات البحرية).",
+    itin_7d_d2: "اليوم ٢ (الأربعاء ١٤ تموز): رحلة شمالاً إلى جبيل والبترون (الأسواق القديمة، المأكولات البحرية ومصانع النبيذ مثل إكسير Ixsir).",
     itin_7d_d3: "اليوم ٣ (الخميس ١٥ تموز): يوم الزفاف!",
     itin_7d_d4: "اليوم ٤ (الجمعة ١٦ تموز): لقاء اليوم التالي!",
-    itin_7d_d5: "اليوم ٥ (السبت ١٧ تموز): جبال الشوف — محمية الأرز، قصر بيت الدين ودير القمر.",
+    itin_7d_d5: "اليوم ٥ (السبت ١٧ تموز): جبال الشوف: محمية الأرز، قصر بيت الدين ودير القمر.",
     itin_7d_d6: "اليوم ٦ (الأحد ١٨ تموز): مغارة جعيتا + حريصا من جونية، أو جولة نبيذ وغداء في البقاع.",
     itin_7d_d7: "اليوم ٧ (الإثنين ١٩ تموز): مقاهي بيروت، تسوّق وسهرة ختامية.",
 
-    itin_10d_d1: "الأيام ١–٢: بيروت (جولة سياحية في وسط المدينة، المتحف الوطني والسهر).",
+    itin_10d_d1: "الأيام ١ و ٢: بيروت (جولة سياحية في وسط المدينة، المتحف الوطني والسهر).",
     itin_10d_d2: "اليوم ٣ (الأربعاء ١٤ تموز): مغارة جعيتا + حريصا + ميناء جبيل القديم.",
     itin_10d_d3: "اليوم ٤ (الخميس ١٥ تموز): يوم الزفاف!",
     itin_10d_d4: "اليوم ٥ (الجمعة ١٦ تموز): لقاء اليوم التالي ومساء هادئ.",
-    itin_10d_d5: "اليوم ٦ (السبت ١٧ تموز): البترون (رحلة بحرية، شواطئ وعصير الليموناضة).",
-    itin_10d_d6: "الأيام ٧–٨: البقاع — قلعة بعلبك الرومانية وتذوّق النبيذ (كسارة، كفريا، مسايا).",
+    itin_10d_d5: "اليوم ٦ (السبت ١٧ تموز): البترون (رحلة بحرية، شواطئ، عصير الليموناضة ومصانع النبيذ في تلال البترون مثل إكسير Ixsir).",
+    itin_10d_d6: "الأيام ٧ و ٨: البقاع: قلعة بعلبك الرومانية وتذوّق النبيذ (كسارة، كفريا، مسايا).",
     itin_10d_d7: "اليوم ٩: جبال الشوف (الأرز، دير القمر وبيت الدين).",
-    itin_10d_d8: "الأيام ١٠–١١+: وادي قاديشا (أديرة اليونسكو والمشي في الطبيعة) أو الطيران الشراعي فوق جونية.",
+    itin_10d_d8: "الأيام ١٠ و ١١+: وادي قاديشا (أديرة اليونسكو والمشي في الطبيعة) أو الطيران الشراعي فوق جونية.",
 
     p3_hi_beirut_t: "أجمل ما في بيروت",
     p3_hi_beirut_b: "المشي على الكورنيش، الجميزة ومار مخايل، جولة وسط المدينة التاريخية والمتحف الوطني.",
     p3_hi_coast_t: "الساحل الشمالي والمغاور",
-    p3_hi_coast_b: "جبيل الأثرية، البترون الساحلية، مغارة جعيتا وتلفريك حريصا.",
+    p3_hi_coast_b: "جبيل الأثرية، البترون الساحلية (الشواطئ ومصانع النبيذ مثل إكسير Ixsir)، مغارة جعيتا وتلفريك حريصا.",
     p3_hi_mtn_t: "الجبال والآثار والنبيذ",
     p3_hi_mtn_b: "أرز الشوف، دير القمر وبيت الدين، وادي قاديشا، معابد بعلبك وكروم البقاع.",
     p3_hi_beach_t: "نوادي الشاطئ الصيفية",
-    p3_hi_beach_b: "صيف لبنان هو البحر والجبل — سنشارككم قائمة بأفضل الشواطئ قبل تموز.",
+    p3_hi_beach_b: "صيف لبنان هو البحر والجبل، وسنشارككم قائمة بأفضل الشواطئ قبل تموز.",
 
     p3_contact_title: "تحتاجون نصيحة محلية، مطاعم غير سياحية أو معلومات السير؟",
     p3_contact_sub: "راسلونا مباشرةً على واتساب! يسعدنا مساعدتكم في السكن والمطاعم وأفضل أوقات التنقل.",
     p3_mario_note: "ماريو · اتصال وواتساب (+31 6 84 23 18 53)",
-    p3_sofia_note: "صوفيا · واتساب فقط (+34 685 71 20 63)"
+    p3_sofia_note: "صوفيا · واتساب فقط (+31 6 11 03 87 71)"
   }
 };
