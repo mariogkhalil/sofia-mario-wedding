@@ -722,6 +722,29 @@ html[dir="rtl"] .page-eyebrow {
   margin: 0 0 0.3rem;
 }
 
+.timeline-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-head h3 {
+  margin: 0;
+}
+
+.place-ar-motif {
+  font-family: var(--font-arabic-calligraphy);
+  font-size: 1.45rem;
+  line-height: 1.1;
+  color: var(--ink-ghost);
+  font-weight: 400;
+  direction: rtl;
+  user-select: none;
+}
+
 .timeline-body p {
   margin: 0 0 0.65rem;
   color: var(--ink-soft);

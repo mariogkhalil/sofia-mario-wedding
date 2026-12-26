@@ -7,7 +7,7 @@ window.WEDDING_TRANSLATIONS = {
   en: {
     // Navigation & Common
     nav_wedding: "The Wedding",
-    nav_registry: "Registry",
+    nav_registry: "Wedding Gift",
     nav_lebanon: "Discover Lebanon",
     footer_note: "Thursday, 15 July 2027 · Ajaltoun & Dbayeh, Lebanon",
     footer_living: "Living guide: details will continue to be updated closer to the wedding.",
@@ -18,13 +18,11 @@ window.WEDDING_TRANSLATIONS = {
     btn_open_map: "Open in Google Maps",
 
     // Page 1: Wedding Main Info
-    p1_script: "Save the date",
     p1_date: "Thursday, 15 July, 2027",
     p1_country: "Lebanon",
-    p1_formal: "Formal invitation to follow",
     p1_cta_guide: "Discover Lebanon Guide",
-    p1_cta_registry: "Wedding Registry",
-    p1_cta_rsvp: "Reserve via WhatsApp",
+    p1_cta_registry: "Wedding Gift",
+    p1_cta_rsvp: "RSVP by 31 May",
 
     p1_fact_date_label: "Date",
     p1_fact_date_val: "Thu, 15 July 2027",
@@ -36,7 +34,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formal",
 
     p1_schedule_title: "Wedding Schedule",
-    p1_schedule_sub: "Current timeline. Exact times are still TBC and will be confirmed in your official invitation.",
+    p1_schedule_sub: "Exact timings are still TBC, these will be confirmed closer to the date.",
     p1_t1_time: "16:30",
     p1_t1_tag: "Ceremony · TBC",
     p1_t1_title: "Wedding Ceremony in Ajaltoun",
@@ -44,30 +42,26 @@ window.WEDDING_TRANSLATIONS = {
     p1_t2_time: "18:00",
     p1_t2_tag: "Welcome Drink · TBC",
     p1_t2_title: "Welcome Drink in Dbayeh",
-    p1_t2_desc: "25 minutes south of Ajaltoun and 15 minutes north of Beirut. Gather by the sea and gardens to toast as sunset begins.",
+    p1_t2_desc: "25 minutes south of Ajaltoun and 15 minutes north of Beirut.",
     p1_t3_time: "19:00",
     p1_t3_tag: "Dinner & Party · TBC",
     p1_t3_title: "Dinner & After-Party in Dbayeh",
     p1_t3_desc: "Expect lots of traditional Lebanese food with a slight twist, plenty of dancing, and an after-party for as long as we want!",
-    p1_t4_time: "16 July",
-    p1_t4_tag: "Friday · Save the Date",
-    p1_t4_title: "The Day-After Gathering",
-    p1_t4_desc: "Join us for a relaxed afternoon and early dinner around 6 to 7 pm on Friday, 16 July. Please save the day too if you'd like to come!",
 
     p1_details_title: "Good to Know",
     p1_dress_title: "Dress Code: Formal",
-    p1_dress_desc: "Summer formal attire for a warm Lebanese July evening. If you'd like any extra guidance on outfits or weather, just text Sofia on WhatsApp!",
+    p1_dress_desc: "Summer formal attire for a warm Lebanese July evening. Please note that the ceremony is on grass, so be careful with heels, while dinner is indoors with air conditioning. If you'd like any extra guidance on outfits or weather, just text Sofia on WhatsApp!",
     p1_transport_title: "Wedding Transportation",
-    p1_transport_desc: "We will share full transport and shuttle updates between the ceremony and reception in the official invitation. If you don't have wedding transportation, please let us know so we can arrange it for you.",
+    p1_transport_desc: "If you don't have wedding transportation, please let us know so we can arrange it for you. We will share full transport and shuttle updates between the ceremony and reception closer to the wedding date.",
     p1_rsvp_title: "Coming to Celebrate With Us?",
-    p1_rsvp_desc: "To reserve your spot early, ask about flights or group guesthouses, or let us know you're coming, message Mario or Sofia directly on WhatsApp.",
+    p1_rsvp_desc: "Please let us know if you will be joining us by 31 May 2027, via WhatsApp to either Sofia or Mario. If you have any questions about flights, accommodation or anything else, please feel free to reach out to us directly via WhatsApp. We will be happy to help!",
 
-    // Page 2: Registry
-    p2_eyebrow: "Wedding Registry",
+    // Page 2: Wedding Gift
+    p2_eyebrow: "Wedding Gift",
     p2_title: "Your Presence Is Everything",
-    p2_lead: "We truly expect no wedding registry and simply prefer that you come celebrate with us in Lebanon.",
+    p2_lead: "We do not expect any wedding gifts; having you celebrate with us is already more than enough.",
     p2_note_title: "A Quick Note From Us",
-    p2_note_p1: "Having you travel to Lebanon to share this weekend with us is already more than we could ever ask for. Please do not feel any obligation to bring a gift.",
+    p2_note_p1: "Having you travel to Lebanon to share this occasion with us is already more than we could ever ask for. Please do not feel any obligation to bring a gift.",
     p2_note_p2: "However, for those who really insist on contributing toward our future together, we've shared our bank details below.",
     p2_bank_title: "Bank Transfer Details",
     p2_lbl_beneficiary: "Beneficiary",
@@ -75,7 +69,7 @@ window.WEDDING_TRANSLATIONS = {
     p2_lbl_bic: "BIC / SWIFT Code",
     p2_lbl_bank: "Bank Name & Address",
     p2_lbl_correspondent: "Correspondent BIC",
-    p2_cash_title: "Cash in Lebanon",
+    p2_cash_title: "For our guests in Lebanon",
     p2_cash_desc: "For our family and friends in Lebanon (or anyone who prefers), cash gifts in person are also warmly welcomed.",
     p2_questions_title: "Questions?",
     p2_questions_desc: "Feel free to message either of us anytime on WhatsApp.",
@@ -117,8 +111,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_sim_body: "Lebanon's two local mobile operators are Alfa and Touch. Local SIMs work well, though buying one sometimes requires a national ID or passport. A super easy alternative is getting an international eSIM (e.g. Simly) before flying. Remember: download and SMS-verify Allo Taxi BEFORE arriving if you won't have a Lebanese number!",
 
     p3_weather_badge: "July Weather & Dress",
-    p3_weather_title: "Summer Heat, Dress & Water",
-    p3_weather_body: "Mid-July is hot and sunny on the coast (cooler in the mountains). Pack breathable summer clothes, swimwear, and sunglasses. Dress is relaxed like Europe (shorts, dresses, bikinis on beaches); sanctuaries like Harissa provide cover-up robes at the entrance. Never drink tap water or use it for tea or coffee; always use bottled water.",
+    p3_weather_title: "Summer Heat & Dress",
+    p3_weather_body: "Mid-July is hot and sunny on the coast (cooler in the mountains). Pack breathable summer clothes, swimwear, and sunglasses. Dress is relaxed like Europe (shorts, dresses, bikinis on beaches); sanctuaries like Harissa provide cover-up robes at the entrance.",
 
     p3_lang_badge: "Communication",
     p3_lang_title: "Languages Spoken",
@@ -132,7 +126,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_trans_title: "Getting There & Getting Around",
     p3_trans_sub: "Flights into Beirut, why we recommend Allo Taxi over Uber, and tips for driving in Lebanon.",
     p3_flights_title: "Flying to Beirut (BEY)",
-    p3_flights_body: "Lebanon's main airport is Beirut Rafic Hariri International Airport (BEY) just south of Beirut (a northern airport is under development and could be handy for Batroun or Byblos if open by summer 2027). From Europe, our top picks for reliability are Middle East Airlines (MEA from Paris, Amsterdam, Spain) and Turkish Airlines (via Istanbul). Other options include Transavia, Lufthansa, Pegasus, SAS, and Tarom.",
+    p3_flights_body: "Lebanon's main airport is Beirut Rafic Hariri International Airport (BEY) just south of Beirut (a northern airport is under development and could be handy for Batroun or Byblos if open by summer 2027). From Europe, our top picks for reliability are Middle East Airlines (MEA from Paris, Amsterdam, Spain) and Turkish Airlines (via Istanbul). EU airlines are more likely to cancel than Turkish Airlines or MEA, and MEA tickets can also be cancelled for a small fee. Other options include Transavia, Lufthansa, Pegasus, SAS, and Tarom.",
 
     p3_apps_title: "Taxi Apps: Use Allo Taxi, Watch Out on Uber/Bolt",
     p3_apps_li1: "Allo Taxi (Recommended): Lebanon's most reliable ride app. Download and complete SMS verification BEFORE arriving in Lebanon (or with a Lebanese SIM).",
@@ -170,8 +164,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_eat_c2_body: "Grab a fresh manousheh (zaatar, cheese, or lahme bi ajin), crispy falafel, shawarma, or saj wraps for around $5 to $10. For sweets, try Tripoli baklava, warm knefeh in a sesame bun for breakfast, and stretchy Lebanese booza ice cream.",
     p3_eat_c3_title: "Vineyards & Arak",
     p3_eat_c3_body: "Lebanon has over 5,000 years of winemaking across the Bekaa Valley (Ksara, Kefraya, Massaya) and the hills of Batroun (such as Ixsir). Also try Arak, Lebanon's national anise spirit mixed with water and ice until it turns milky white.",
-    p3_eat_c4_title: "Budget & Food Safety Tip",
-    p3_eat_c4_body: "Budget ~$10/day for street-food sandwiches, ~$50 to $60 for sit-down restaurants, or ~$100/day on average. Because food regulations vary, stick to trusted recommendations and ask us anytime!",
+    p3_eat_c4_title: "Budget, Tap Water & Food Safety",
+    p3_eat_c4_body: "Budget ~$10/day for street-food sandwiches, ~$50 to $60 for sit-down restaurants, or ~$100/day on average. Because food regulations vary, stick to trusted recommendations and ask us anytime! Also, never drink tap water or use it for tea or coffee; always stick to bottled water.",
 
     // Explore & Itineraries
     p3_exp_title: "What to Do & Suggested Itineraries",
@@ -194,7 +188,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_7d_d6: "Day 6 (Sun, 18 July): Jeita Grotto + Harissa cable car from Jounieh, OR a vineyard tour & lunch in the Bekaa Valley.",
     itin_7d_d7: "Day 7 (Mon, 19 July): Cafés, shopping, and a final night out in Beirut.",
 
-    itin_10d_d1: "Days 1 & 2 (Mon & Tue): Beirut: guided Downtown walk (Phoenician wall & Roman ruins), National Museum, and nightlife.",
+    itin_10d_d1: "Days 1 & 2 (Mon & Tue): Beirut: guided Downtown walk (Phoenician wall & Roman ruins), Sursock Museum, and nightlife.",
     itin_10d_d2: "Day 3 (Wed, 14 July): Jeita Grotto + Harissa + Byblos old port.",
     itin_10d_d3: "Day 4 (Thu, 15 July): Wedding Day!",
     itin_10d_d4: "Day 5 (Fri, 16 July): Day-After Gathering & relaxed evening.",
@@ -204,7 +198,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_10d_d8: "Days 10 & 11+: Qadisha Valley (UNESCO cliffside monasteries & hikes), paragliding over Jounieh, or extra beach club days.",
 
     p3_hi_beirut_t: "Beirut Highlights",
-    p3_hi_beirut_b: "Walk the Corniche at sunset, explore Gemmayzeh & Mar Mikhael, take a guided Downtown history walk, and visit the National Museum (skip Sursock unless you love quick architecture stops).",
+    p3_hi_beirut_b: "Walk the Corniche at sunset, explore Gemmayzeh & Mar Mikhael, take a guided Downtown history walk, and skip the National Museum to visit the Sursock Museum instead (and stop by Em Sherif nearby for lunch, even if it's on the pricey side).",
     p3_hi_coast_t: "North Coast & Caves",
     p3_hi_coast_b: "Byblos (one of the world's oldest cities), Batroun (beaches, lemonade, laid-back bars, and scenic wineries like Ixsir), Jeita Grotto caves, and the Jounieh to Harissa cable car.",
     p3_hi_mtn_t: "Mountains, Ruins & Wine",
@@ -216,12 +210,12 @@ window.WEDDING_TRANSLATIONS = {
     p3_contact_title: "Need Local Advice, Restaurant Picks, or Traffic Tips?",
     p3_contact_sub: "Message us directly! Whether you want to know the best hour to drive north, find a group guesthouse, or get non-touristy dinner picks near where you stay, we're one WhatsApp away.",
     p3_mario_note: "Mario · Calls & WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · WhatsApp Only (+31 6 11 03 87 71)"
+    p3_sofia_note: "Sofia · Calls & WhatsApp (+31 6 11 03 87 71)"
   },
 
   fr: {
     nav_wedding: "Le Mariage",
-    nav_registry: "Liste de Mariage",
+    nav_registry: "Cadeau de Mariage",
     nav_lebanon: "Découvrir le Liban",
     footer_note: "Jeudi 15 juillet 2027 · Ajaltoun & Dbayeh, Liban",
     footer_living: "Guide évolutif : nous ajouterons encore plus de détails à l'approche du mariage.",
@@ -231,13 +225,11 @@ window.WEDDING_TRANSLATIONS = {
     btn_whatsapp_sofia: "WhatsApp Sofia",
     btn_open_map: "Ouvrir sur Google Maps",
 
-    p1_script: "Réservez la date",
     p1_date: "Jeudi 15 juillet 2027",
     p1_country: "Liban",
-    p1_formal: "Faire-part officiel à suivre",
     p1_cta_guide: "Guide : Découvrir le Liban",
-    p1_cta_registry: "Liste de Mariage",
-    p1_cta_rsvp: "Confirmer via WhatsApp",
+    p1_cta_registry: "Cadeau de Mariage",
+    p1_cta_rsvp: "Répondre avant le 31 mai",
 
     p1_fact_date_label: "Date",
     p1_fact_date_val: "Jeu. 15 juillet 2027",
@@ -249,7 +241,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formelle",
 
     p1_schedule_title: "Programme du Mariage",
-    p1_schedule_sub: "Programme indicatif. Les horaires définitifs seront confirmés dans le faire-part officiel.",
+    p1_schedule_sub: "Les horaires exacts sont encore à confirmer et seront précisés à l'approche de la date.",
     p1_t1_time: "16h30",
     p1_t1_tag: "Cérémonie · À confirmer",
     p1_t1_title: "Cérémonie à Ajaltoun",
@@ -257,29 +249,25 @@ window.WEDDING_TRANSLATIONS = {
     p1_t2_time: "18h00",
     p1_t2_tag: "Verre de bienvenue · À confirmer",
     p1_t2_title: "Verre de bienvenue à Dbayeh",
-    p1_t2_desc: "À 25 min au sud d'Ajaltoun et 15 min au nord de Beyrouth. Retrouvons-nous au coucher du soleil.",
+    p1_t2_desc: "À 25 min au sud d'Ajaltoun et 15 min au nord de Beyrouth.",
     p1_t3_time: "19h00",
     p1_t3_tag: "Dîner & Fête · À confirmer",
     p1_t3_title: "Dîner et soirée à Dbayeh",
     p1_t3_desc: "Cuisine libanaise traditionnelle avec une touche de modernité, beaucoup de danse et une fête jusqu'au bout de la nuit !",
-    p1_t4_time: "16 juillet",
-    p1_t4_tag: "Vendredi · À réserver",
-    p1_t4_title: "Le lendemain du mariage",
-    p1_t4_desc: "Rejoignez-nous pour un moment détente en fin d'après-midi et un dîner tôt vers 18h à 19h le vendredi 16 juillet. Gardez aussi cette journée si vous souhaitez vous joindre à nous !",
 
     p1_details_title: "Bon à Savoir",
     p1_dress_title: "Code vestimentaire : Formel",
-    p1_dress_desc: "Tenue habillée d'été pour une douce soirée de juillet au Liban. Pour tout conseil tenue ou météo, écrivez à Sofia sur WhatsApp !",
+    p1_dress_desc: "Tenue habillée d'été pour une douce soirée de juillet au Liban. Notez que la cérémonie a lieu sur de l'herbe (attention aux talons), tandis que le dîner est à l'intérieur avec climatisation. Pour tout conseil tenue ou météo, écrivez à Sofia sur WhatsApp !",
     p1_transport_title: "Transports le jour J",
-    p1_transport_desc: "Nous partagerons les détails logistiques et navettes entre la cérémonie et la réception dans le faire-part officiel. Si vous n'avez pas de transport pour le mariage, prévenez-nous afin que nous puissions l'organiser pour vous.",
+    p1_transport_desc: "Si vous n'avez pas de transport pour le mariage, prévenez-nous afin que nous puissions l'organiser pour vous. Nous partagerons toutes les informations sur les navettes entre la cérémonie et la réception à l'approche du mariage.",
     p1_rsvp_title: "Vous venez fêter avec nous ?",
-    p1_rsvp_desc: "Pour pré-réserver votre place, poser des questions sur les vols/hébergements ou confirmer votre venue, écrivez à Mario ou Sofia sur WhatsApp.",
+    p1_rsvp_desc: "Merci de nous confirmer votre présence avant le 31 mai 2027, par WhatsApp auprès de Sofia ou de Mario. Si vous avez la moindre question sur les vols, l'hébergement ou autre chose, n'hésitez pas à nous écrire directement sur WhatsApp. Nous serons ravis de vous aider !",
 
-    p2_eyebrow: "Liste de Mariage",
+    p2_eyebrow: "Cadeau de Mariage",
     p2_title: "Votre présence est notre plus beau cadeau",
-    p2_lead: "Nous n'avons pas de liste de mariage et préférons avant tout que vous veniez célébrer avec nous au Liban.",
+    p2_lead: "Nous n'attendons aucun cadeau de mariage ; votre présence pour célébrer avec nous est déjà amplement suffisante.",
     p2_note_title: "Un petit mot",
-    p2_note_p1: "Votre voyage jusqu'au Liban pour partager ce moment avec nous est déjà le plus merveilleux des cadeaux. Ne vous sentez aucune obligation.",
+    p2_note_p1: "Votre voyage jusqu'au Liban pour partager cette occasion avec nous est déjà le plus merveilleux des cadeaux. Ne vous sentez aucune obligation.",
     p2_note_p2: "Toutefois, si vous insistez vraiment pour participer à notre avenir à deux, voici nos coordonnées bancaires ci-dessous.",
     p2_bank_title: "Coordonnées Bancaires",
     p2_lbl_beneficiary: "Bénéficiaire",
@@ -287,7 +275,7 @@ window.WEDDING_TRANSLATIONS = {
     p2_lbl_bic: "Code BIC / SWIFT",
     p2_lbl_bank: "Banque & Adresse",
     p2_lbl_correspondent: "BIC Correspondant",
-    p2_cash_title: "En espèces au Liban",
+    p2_cash_title: "Pour nos invités au Liban",
     p2_cash_desc: "Pour nos proches au Liban (ou ceux qui préfèrent), les dons en espèces sur place sont également les bienvenus.",
     p2_questions_title: "Une question ?",
     p2_questions_desc: "N'hésitez pas à nous écrire à tout moment sur WhatsApp.",
@@ -326,8 +314,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_sim_body: "Les opérateurs locaux sont Alfa et Touch (une pièce d'identité/passeport peut être exigée). L'alternative la plus simple est d'acheter une eSIM (par ex. Simly) avant de partir. Important : téléchargez et validez Allo Taxi par SMS AVANT d'atterrir !",
 
     p3_weather_badge: "Été & Tenue",
-    p3_weather_title: "Chaleur, Tenues & Eau",
-    p3_weather_body: "Mi-juillet est chaud et ensoleillé sur la côte (plus frais en montagne). Prévoyez des tenues légères et maillots de bain ; le style vestimentaire est libre comme en Europe (des robes sont fournies à l'entrée des sanctuaires comme Harissa). Ne buvez jamais l'eau du robinet.",
+    p3_weather_title: "Chaleur & Tenues",
+    p3_weather_body: "Mi-juillet est chaud et ensoleillé sur la côte (plus frais en montagne). Prévoyez des tenues légères et maillots de bain ; le style vestimentaire est libre comme en Europe (des robes sont fournies à l'entrée des sanctuaires comme Harissa).",
 
     p3_lang_badge: "Langues",
     p3_lang_title: "Langues Parlées",
@@ -340,7 +328,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_trans_title: "Transports & Déplacements",
     p3_trans_sub: "Vols vers Beyrouth, pourquoi privilégier Allo Taxi à Uber, et nos conseils de conduite.",
     p3_flights_title: "Arriver à Beyrouth (BEY)",
-    p3_flights_body: "L'aéroport principal est Beyrouth Rafic Hariri (BEY) (un aéroport au nord est en projet pour 2027, pratique si vous logez vers Batroun ou Byblos). Depuis l'Europe, MEA (Paris, Amsterdam, Espagne) et Turkish Airlines (via Istanbul) sont les plus fiables. Autres compagnies : Transavia, Lufthansa, Pegasus, SAS, Tarom.",
+    p3_flights_body: "L'aéroport principal est Beyrouth Rafic Hariri (BEY) (un aéroport au nord est en projet pour 2027, pratique si vous logez vers Batroun ou Byblos). Depuis l'Europe, MEA (Paris, Amsterdam, Espagne) et Turkish Airlines (via Istanbul) sont les plus fiables : les compagnies européennes annulent plus souvent que Turkish Airlines ou MEA, et les billets MEA peuvent être annulés moyennant de petits frais. Autres compagnies : Transavia, Lufthansa, Pegasus, SAS, Tarom.",
 
     p3_apps_title: "Applications & Taxis",
     p3_apps_li1: "Allo Taxi (Recommandé) : l'équivalent fiable d'Uber au Liban. Téléchargez-le et validez le SMS AVANT votre arrivée.",
@@ -376,8 +364,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_eat_c2_body: "Manouché (zaatar, fromage, lahmé bi ajin), falafel, shawarma (~5 à 10 $). Côté sucré : baklava, knefé (dans un petit pain au sésame le matin !) et glace libanaise.",
     p3_eat_c3_title: "Vignobles & Arak",
     p3_eat_c3_body: "Plus de 5 000 ans de viticulture dans la Békaa (Ksara, Kefraya, Massaya) et sur les collines de Batroun (comme Ixsir). Goûtez aussi à l'Arak, servi avec de l'eau et des glaçons.",
-    p3_eat_c4_title: "Budget & Précaution",
-    p3_eat_c4_body: "Comptez ~10 $/jour en street-food, 50 à 60 $ au restaurant, ou ~100 $/jour en moyenne. Privilégiez les bonnes adresses recommandées, et demandez-nous !",
+    p3_eat_c4_title: "Budget, Eau & Précaution",
+    p3_eat_c4_body: "Comptez ~10 $/jour en street-food, 50 à 60 $ au restaurant, ou ~100 $/jour en moyenne. Privilégiez les bonnes adresses recommandées et demandez-nous ! Ne buvez jamais l'eau du robinet et ne l'utilisez pas pour le thé ou le café : prenez toujours de l'eau en bouteille.",
 
     p3_exp_title: "À Faire & Itinéraires Suggérés",
     p3_exp_sub: "Programmes adaptés autour du mariage le jeudi 15 juillet et du lendemain le vendredi 16 juillet.",
@@ -399,7 +387,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_7d_d6: "Jour 6 (Dim 18 juil.) : Grotte de Jeita + Harissa depuis Jounieh, OU dégustation de vins dans la Békaa.",
     itin_7d_d7: "Jour 7 (Lun 19 juil.) : Cafés, shopping et dernière soirée à Beyrouth.",
 
-    itin_10d_d1: "Jours 1 & 2 : Beyrouth (visite guidée du centre-ville, Musée national, vie nocturne).",
+    itin_10d_d1: "Jours 1 & 2 : Beyrouth (visite guidée du centre-ville, Musée Sursock, vie nocturne).",
     itin_10d_d2: "Jour 3 (Mer 14 juil.) : Grotte de Jeita + Harissa + vieux port de Byblos.",
     itin_10d_d3: "Jour 4 (Jeu 15 juil.) : Jour du Mariage !",
     itin_10d_d4: "Jour 5 (Ven 16 juil.) : Lendemain du mariage & soirée détente.",
@@ -409,7 +397,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_10d_d8: "Jours 10 & 11+ : Vallée de la Qadisha (monastères UNESCO & randonnées), parapente à Jounieh ou plage.",
 
     p3_hi_beirut_t: "Beyrouth",
-    p3_hi_beirut_b: "Corniche au coucher du soleil, Gemmayzeh & Mar Mikhael, visite guidée du centre-ville et Musée national.",
+    p3_hi_beirut_b: "Corniche au coucher du soleil, Gemmayzeh & Mar Mikhael, visite guidée du centre-ville, et privilégiez le Musée Sursock plutôt que le Musée national (avec un déjeuner chez Em Sherif juste à côté, même si c'est un peu cher).",
     p3_hi_coast_t: "Côte Nord & Grottes",
     p3_hi_coast_b: "Byblos (cité millénaire), Batroun (plages, limonade et vignobles comme Ixsir), grotte de Jeita et téléphérique de Harissa.",
     p3_hi_mtn_t: "Montagnes, Histoire & Vins",
@@ -420,12 +408,12 @@ window.WEDDING_TRANSLATIONS = {
     p3_contact_title: "Besoin d'un restaurant local, d'un hébergement ou d'infos trafic ?",
     p3_contact_sub: "Écrivez-nous directement sur WhatsApp ! Selon votre quartier et vos envies, nous vous guiderons avec plaisir.",
     p3_mario_note: "Mario · Appels & WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · WhatsApp uniquement (+31 6 11 03 87 71)"
+    p3_sofia_note: "Sofia · Appels & WhatsApp (+31 6 11 03 87 71)"
   },
 
   es: {
     nav_wedding: "La Boda",
-    nav_registry: "Lista de Bodas",
+    nav_registry: "Regalo de Boda",
     nav_lebanon: "Descubrir Líbano",
     footer_note: "Jueves, 15 de julio de 2027 · Ajaltoun y Dbayeh, Líbano",
     footer_living: "Guía viva: iremos actualizando más recomendaciones al acercarse la fecha.",
@@ -435,13 +423,11 @@ window.WEDDING_TRANSLATIONS = {
     btn_whatsapp_sofia: "WhatsApp Sofia",
     btn_open_map: "Abrir en Google Maps",
 
-    p1_script: "Reserva la fecha",
     p1_date: "Jueves, 15 de julio de 2027",
     p1_country: "Líbano",
-    p1_formal: "Invitación formal próximamente",
     p1_cta_guide: "Guía: Descubrir Líbano",
-    p1_cta_registry: "Lista de Bodas",
-    p1_cta_rsvp: "Reservar por WhatsApp",
+    p1_cta_registry: "Regalo de Boda",
+    p1_cta_rsvp: "Confirmar antes del 31 de mayo",
 
     p1_fact_date_label: "Fecha",
     p1_fact_date_val: "Jue, 15 julio 2027",
@@ -453,7 +439,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "Formal",
 
     p1_schedule_title: "Programa de la Boda",
-    p1_schedule_sub: "Horarios orientativos. Los tiempos exactos se confirmarán en la invitación oficial.",
+    p1_schedule_sub: "Los horarios exactos aún están por confirmar y se precisarán más cerca de la fecha.",
     p1_t1_time: "16:30",
     p1_t1_tag: "Ceremonia · Por confirmar",
     p1_t1_title: "Ceremonia en Ajaltoun",
@@ -461,29 +447,25 @@ window.WEDDING_TRANSLATIONS = {
     p1_t2_time: "18:00",
     p1_t2_tag: "Cóctel de bienvenida · Por confirmar",
     p1_t2_title: "Cóctel en Dbayeh",
-    p1_t2_desc: "A 25 min al sur de Ajaltoun y 15 min al norte de Beirut. Brindis al atardecer en el lugar de la recepción.",
+    p1_t2_desc: "A 25 min al sur de Ajaltoun y 15 min al norte de Beirut.",
     p1_t3_time: "19:00",
     p1_t3_tag: "Cena y Fiesta · Por confirmar",
     p1_t3_title: "Cena y fiesta en Dbayeh",
     p1_t3_desc: "Mucha comida tradicional libanesa con un toque especial, muchísimo baile y fiesta hasta que aguantemos.",
-    p1_t4_time: "16 de julio",
-    p1_t4_tag: "Viernes · Guarda el día",
-    p1_t4_title: "Encuentro del día siguiente",
-    p1_t4_desc: "Acompáñanos en una tarde relajada con cena temprana sobre las 18:00 a 19:00 el viernes 16 de julio. ¡Guarda ese día también si quieres sumarte!",
 
     p1_details_title: "Información Útil",
     p1_dress_title: "Código de vestimenta: Formal",
-    p1_dress_desc: "Etiqueta de verano para una cálida noche de julio en Líbano. Si quieres orientación sobre ropa o clima, escribe a Sofia por WhatsApp.",
+    p1_dress_desc: "Etiqueta de verano para una cálida noche de julio en Líbano. Ten en cuenta que la ceremonia es sobre césped (cuidado con los tacones), mientras que la cena es en interior con aire acondicionado. Si quieres orientación sobre ropa o clima, escribe a Sofia por WhatsApp.",
     p1_transport_title: "Transporte el día de la boda",
-    p1_transport_desc: "Compartiremos los detalles de traslados entre la ceremonia y la recepción en la invitación oficial. Si no tienes transporte para la boda, avísanos para que podamos organizarlo para ti.",
+    p1_transport_desc: "Si no tienes transporte para la boda, avísanos para que podamos organizarlo para ti. Compartiremos todos los detalles de traslados y autobuses entre la ceremonia y la recepción más cerca de la fecha de la boda.",
     p1_rsvp_title: "¿Vienes a celebrarlo con nosotros?",
-    p1_rsvp_desc: "Para confirmar tu asistencia, reservar con tiempo o consultar sobre vuelos y alojamiento, escríbenos directo por WhatsApp.",
+    p1_rsvp_desc: "Por favor, confírmanos si nos acompañarás antes del 31 de mayo de 2027 por WhatsApp a Sofia o a Mario. Si tienes cualquier duda sobre vuelos, alojamiento o cualquier otra cosa, escríbenos directamente por WhatsApp. ¡Estaremos encantados de ayudarte!",
 
-    p2_eyebrow: "Lista de Bodas",
+    p2_eyebrow: "Regalo de Boda",
     p2_title: "Vuestra presencia es nuestro mejor regalo",
-    p2_lead: "No esperamos ninguna lista de bodas; realmente preferimos que vengáis a celebrarlo con nosotros a Líbano.",
+    p2_lead: "No esperamos ningún regalo de boda; contar con vosotros para celebrarlo juntos es ya más que suficiente.",
     p2_note_title: "Una nota nuestra",
-    p2_note_p1: "El esfuerzo de viajar hasta Líbano para acompañarnos ese fin de semana ya lo significa todo. No sintáis ninguna obligación de hacer un regalo.",
+    p2_note_p1: "El esfuerzo de viajar hasta Líbano para acompañarnos en esta ocasión ya lo significa todo. No sintáis ninguna obligación de hacer un regalo.",
     p2_note_p2: "Aun así, para quienes realmente insistan en colaborar con nuestro futuro juntos, os dejamos nuestros datos bancarios.",
     p2_bank_title: "Datos Bancarios",
     p2_lbl_beneficiary: "Beneficiario",
@@ -491,7 +473,7 @@ window.WEDDING_TRANSLATIONS = {
     p2_lbl_bic: "Código BIC / SWIFT",
     p2_lbl_bank: "Banco y Dirección",
     p2_lbl_correspondent: "BIC Corresponsal",
-    p2_cash_title: "Efectivo en Líbano",
+    p2_cash_title: "Para nuestros invitados en Líbano",
     p2_cash_desc: "Para nuestros invitados en Líbano (o quien lo prefiera), también agradecemos de corazón los regalos en efectivo en persona.",
     p2_questions_title: "¿Dudas?",
     p2_questions_desc: "Escríbenos cuando quieras por WhatsApp.",
@@ -529,9 +511,9 @@ window.WEDDING_TRANSLATIONS = {
     p3_sim_title: "SIM local y eSIM",
     p3_sim_body: "Las operadoras locales son Alfa y Touch (a veces piden documento de identidad/pasaporte). Una opción comodísima es comprar una eSIM internacional (por ejemplo, Simly) antes del vuelo. ¡Recuerda descargar y verificar Allo Taxi por SMS ANTES de llegar!",
 
-    p3_weather_badge: "Clima y Salud",
-    p3_weather_title: "Verano, Vestimenta y Agua",
-    p3_weather_body: "Julio es caluroso y soleado en la costa (más fresco en la montaña). Trae ropa ligera y bañador; se viste como en Europa (en santuarios como Harissa prestan túnicas en la entrada). Nunca bebas agua del grifo ni la uses para café o té; siempre embotellada.",
+    p3_weather_badge: "Clima y Vestimenta",
+    p3_weather_title: "Verano y Vestimenta",
+    p3_weather_body: "Julio es caluroso y soleado en la costa (más fresco en la montaña). Trae ropa ligera y bañador; se viste como en Europa (en santuarios como Harissa prestan túnicas en la entrada).",
 
     p3_lang_badge: "Idiomas",
     p3_lang_title: "Idiomas",
@@ -544,7 +526,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_trans_title: "Cómo Llegar y Moverse",
     p3_trans_sub: "Vuelos a Beirut, por qué usar Allo Taxi en lugar de Uber y consejos si alquilas coche.",
     p3_flights_title: "Volar a Beirut (BEY)",
-    p3_flights_body: "El aeropuerto principal es Beirut Rafic Hariri (BEY) (hay otro en construcción al norte que podría ayudar si abre antes del verano de 2027). Desde Europa recomendamos MEA (París, Ámsterdam, España) y Turkish Airlines (vía Estambul) por fiabilidad; también vuelan Transavia, Lufthansa, Pegasus, SAS y Tarom.",
+    p3_flights_body: "El aeropuerto principal es Beirut Rafic Hariri (BEY) (hay otro en construcción al norte que podría ayudar si abre antes del verano de 2027). Desde Europa recomendamos MEA (París, Ámsterdam, España) y Turkish Airlines (vía Estambul) por fiabilidad: las aerolíneas europeas suelen cancelar más que Turkish o MEA, y los billetes de MEA se pueden cancelar pagando una pequeña tasa. También vuelan Transavia, Lufthansa, Pegasus, SAS y Tarom.",
 
     p3_apps_title: "Apps y Taxis",
     p3_apps_li1: "Allo Taxi (Recomendada): funciona muy bien. Descárgala y verifica tu número por SMS ANTES de llegar a Líbano.",
@@ -580,8 +562,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_eat_c2_body: "Manousheh (zaatar, queso o carne), falafel, shawarma (~5 a 10 $). Dulces: baklava, knefeh en panecillo para desayunar y helado libanés.",
     p3_eat_c3_title: "Vinos y Arak",
     p3_eat_c3_body: "Más de 5.000 años de tradición vinícola en el Valle de la Bekaa (Ksara, Kefraya, Massaya) y en las colinas de Batroun (como Ixsir). Prueba también el Arak servido con agua y hielo.",
-    p3_eat_c4_title: "Presupuesto y Consejo",
-    p3_eat_c4_body: "~10 $/día en comida callejera, ~50 a 60 $ en restaurantes, o ~100 $/día de media. Elige sitios fiables y pregúntanos cuando quieras.",
+    p3_eat_c4_title: "Presupuesto, Agua y Consejo",
+    p3_eat_c4_body: "~10 $/día en comida callejera, ~50 a 60 $ en restaurantes, o ~100 $/día de media. Elige sitios fiables y pregúntanos cuando quieras. Nunca bebas agua del grifo ni la uses para café o té: toma siempre agua embotellada.",
 
     p3_exp_title: "Qué Hacer e Itinerarios Sugeridos",
     p3_exp_sub: "Rutas organizadas alrededor de la boda el jueves 15 de julio y la reunión del viernes 16.",
@@ -603,7 +585,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_7d_d6: "Día 6 (Dom 18 jul): Gruta de Jeita + Harissa desde Jounieh, O bodegas en el Valle de la Bekaa.",
     itin_7d_d7: "Día 7 (Lun 19 jul): Cafés, compras y última noche en Beirut.",
 
-    itin_10d_d1: "Días 1 y 2: Beirut (paseo guiado por ruinas fenicias/romanas, Museo Nacional y vida nocturna).",
+    itin_10d_d1: "Días 1 y 2: Beirut (paseo guiado por ruinas fenicias/romanas, Museo Sursock y vida nocturna).",
     itin_10d_d2: "Día 3 (Mié 14 jul): Gruta de Jeita + Harissa + puerto de Byblos.",
     itin_10d_d3: "Día 4 (Jue 15 jul): ¡Día de la Boda!",
     itin_10d_d4: "Día 5 (Vie 16 jul): Día siguiente de la boda y tarde tranquila.",
@@ -613,7 +595,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_10d_d8: "Días 10 y 11+: Valle de Qadisha (monasterios UNESCO y senderismo), parapente en Jounieh o días de playa.",
 
     p3_hi_beirut_t: "Lo mejor de Beirut",
-    p3_hi_beirut_b: "Corniche al atardecer, Gemmayzeh y Mar Mikhael, paseo guiado por el centro y Museo Nacional.",
+    p3_hi_beirut_b: "Corniche al atardecer, Gemmayzeh y Mar Mikhael, paseo guiado por el centro, y mejor visitar el Museo Sursock en lugar del Museo Nacional (y comer cerca en Em Sherif, aunque sea algo caro).",
     p3_hi_coast_t: "Costa Norte y Cuevas",
     p3_hi_coast_b: "Byblos (ciudad milenaria), Batroun (playas, bares y bodegas como Ixsir), Gruta de Jeita y teleférico a Harissa.",
     p3_hi_mtn_t: "Montañas, Ruinas y Vino",
@@ -624,7 +606,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_contact_title: "¿Necesitas consejos locales, restaurantes o info de tráfico?",
     p3_contact_sub: "¡Escríbenos directo por WhatsApp! Te ayudamos encantados según dónde te alojes.",
     p3_mario_note: "Mario · Llamadas y WhatsApp (+31 6 84 23 18 53)",
-    p3_sofia_note: "Sofia · Solo WhatsApp (+31 6 11 03 87 71)"
+    p3_sofia_note: "Sofia · Llamadas y WhatsApp (+31 6 11 03 87 71)"
   },
 
   ar: {
@@ -639,13 +621,11 @@ window.WEDDING_TRANSLATIONS = {
     btn_whatsapp_sofia: "واتساب صوفيا",
     btn_open_map: "فتح على خرائط غوغل",
 
-    p1_script: "احفظوا التاريخ",
     p1_date: "الخميس، ١٥ تموز ٢٠٢٧",
     p1_country: "لبنان",
-    p1_formal: "تتبعها الدعوة الرسمية",
     p1_cta_guide: "دليل السفر: اكتشف لبنان",
     p1_cta_registry: "هدية الزفاف",
-    p1_cta_rsvp: "تأكيد الحضور عبر واتساب",
+    p1_cta_rsvp: "تأكيد الحضور قبل ٣١ أيار",
 
     p1_fact_date_label: "التاريخ",
     p1_fact_date_val: "الخميس ١٥ تموز ٢٠٢٧",
@@ -657,7 +637,7 @@ window.WEDDING_TRANSLATIONS = {
     p1_fact_dress_val: "رسمي (Formal)",
 
     p1_schedule_title: "برنامج يوم الزفاف",
-    p1_schedule_sub: "التوقيت المبدئي. سيتم تأكيد المواعيد النهائية في الدعوة الرسمية.",
+    p1_schedule_sub: "المواعيد الدقيقة لا تزال قيد التأكيد، وسيتم تثبيتها مع اقتراب موعد الزفاف.",
     p1_t1_time: "١٦:٣٠",
     p1_t1_tag: "مراسم الزفاف · مبدئي",
     p1_t1_title: "الإكليل في عجلتون",
@@ -665,27 +645,23 @@ window.WEDDING_TRANSLATIONS = {
     p1_t2_time: "١٨:٠٠",
     p1_t2_tag: "مشروب الترحيب · مبدئي",
     p1_t2_title: "استقبال وترحيب في ضبيه",
-    p1_t2_desc: "على بعد ٢٥ دقيقة جنوب عجلتون و١٥ دقيقة شمال بيروت. نلتقي عند الغروب للاحتفال.",
+    p1_t2_desc: "على بعد ٢٥ دقيقة جنوب عجلتون و١٥ دقيقة شمال بيروت.",
     p1_t3_time: "١٩:٠٠",
     p1_t3_tag: "العشاء والسهرة · مبدئي",
     p1_t3_title: "العشاء والحفل في ضبيه",
     p1_t3_desc: "أطيب المأكولات اللبنانية التقليدية بلمسة عصرية، رقص وأجواء فرح حتى ساعات الفجر!",
-    p1_t4_time: "١٦ تموز",
-    p1_t4_tag: "الجمعة · احفظوا اليوم",
-    p1_t4_title: "لقاء اليوم التالي",
-    p1_t4_desc: "انضموا إلينا بعد الظهر لعشاء مبكر ومريح حوالي الساعة ٦ إلى ٧ مساءً يوم الجمعة ١٦ تموز. احفظوا هذا اليوم أيضاً إذا رغبتم بالحضور!",
 
     p1_details_title: "معلومات تهمّكم",
     p1_dress_title: "اللباس: رسمي (Formal)",
-    p1_dress_desc: "أزياء صيفية أنيقة تناسب أمسيات تموز الدافئة في لبنان. لأي استفسار عن الملابس أو الطقس تواصلوا مع صوفيا عبر واتساب.",
+    p1_dress_desc: "أزياء صيفية أنيقة تناسب أمسيات تموز الدافئة في لبنان. يُرجى الانتباه إلى أن الإكليل يقام على العشب (يُفضّل اختيار كعب مناسب)، بينما العشاء في قاعة داخلية مكيّفة. لأي استفسار عن الملابس أو الطقس تواصلوا مع صوفيا عبر واتساب.",
     p1_transport_title: "المواصلات يوم الزفاف",
-    p1_transport_desc: "سنوافيكم بتفاصيل التنقل والحافلات بين الإكليل ومكان السهرة في الدعوة الرسمية. وإذا لم يكن لديكم وسيلة نقل لحضور الزفاف، أخبرونا مسبقاً لنرتّبها لكم.",
+    p1_transport_desc: "إذا لم يكن لديكم وسيلة نقل لحضور الزفاف، أخبرونا مسبقاً لنرتّبها لكم. وسنوافيكم بكافة تفاصيل التنقل والحافلات بين الإكليل ومكان السهرة مع اقتراب موعد الزفاف.",
     p1_rsvp_title: "هل أنتم قادمون للاحتفال معنا؟",
-    p1_rsvp_desc: "لتأكيد حضوركم باكراً أو الاستفسار عن الرحلات والإقامة الجماعية، راسلوا ماريو أو صوفيا مباشرةً عبر واتساب.",
+    p1_rsvp_desc: "يرجى إعلامنا بتأكيد حضوركم قبل ٣١ أيار ٢٠٢٧ عبر واتساب مع صوفيا أو ماريو. وإذا كانت لديكم أي أسئلة حول الرحلات أو الإقامة أو أي أمر آخر، لا تترددوا في مراسلتنا مباشرةً عبر واتساب، وسيسعدنا مساعدتكم!",
 
     p2_eyebrow: "هدية الزفاف",
     p2_title: "حضوركم هو أجمل هدية",
-    p2_lead: "لا نتوقع أي لائحة هدايا، فأمنيتنا الحقيقية هي أن تأتوا وتشاركونا الفرحة في لبنان.",
+    p2_lead: "لا نتوقع أي هدايا زفاف؛ فمشاركتكم لنا هذه الفرحة تكفي وتزيد.",
     p2_note_title: "كلمة من القلب",
     p2_note_p1: "سفركم ومجيئكم إلى لبنان للاحتفال معنا يعني لنا الكثير، ولا داعي لأي التزام بهدية.",
     p2_note_p2: "ولكن لمن يصرّون على المساهمة في بدايتنا الجديدة معاً، نضع تفاصيل الحساب المصرفي أدناه.",
@@ -733,9 +709,9 @@ window.WEDDING_TRANSLATIONS = {
     p3_sim_title: "خطوط الهاتف و eSIM",
     p3_sim_body: "الشركتان المحليتان هما ألفا (Alfa) وتاتش (Touch)، وقد يُطلب إبراز هوية وطنية أو جواز سفر عند الشراء. البديل الأسهل هو شراء eSIM قبل السفر (مثل Simly). تنبيه مهم: حمّلوا تطبيق Allo Taxi وفعّلوا رمز الـ SMS قبل الوصول إلى لبنان!",
 
-    p3_weather_badge: "الطقس والمياه",
-    p3_weather_title: "طقس تموز، اللباس والمياه",
-    p3_weather_body: "منتصف تموز حار ومشمس على الساحل وألطف في الجبال. أحضروا ملابس صيفية خفيفة وملابس سباحة؛ اللباس مريح وحرّ كأوروبا (تُقدَّم أردية عند دخول المزارات الدينية مثل حريصا). لا تشربوا أبداً مياه الصنبور ولا تستخدموها للشاي والقهوة، واعتمدوا المياه المعبأة دائماً.",
+    p3_weather_badge: "الطقس واللباس",
+    p3_weather_title: "طقس تموز واللباس",
+    p3_weather_body: "منتصف تموز حار ومشمس على الساحل وألطف في الجبال. أحضروا ملابس صيفية خفيفة وملابس سباحة؛ اللباس مريح وحرّ كأوروبا (تُقدَّم أردية عند دخول المزارات الدينية مثل حريصا).",
 
     p3_lang_badge: "اللغة",
     p3_lang_title: "اللغات المحكية",
@@ -748,7 +724,7 @@ window.WEDDING_TRANSLATIONS = {
     p3_trans_title: "الوصول والتنقل داخل لبنان",
     p3_trans_sub: "الرحلات إلى بيروت، لماذا ننصح بـ Allo Taxi بدل أوبر، ونصائح القيادة.",
     p3_flights_title: "السفر إلى مطار بيروت (BEY)",
-    p3_flights_body: "المطار الرئيسي هو مطار رفيق الحريري الدولي في بيروت (وهناك مطار في الشمال قيد التطوير قد يفيد المتجهين إلى البترون وجبيل إن افتُتح صيف ٢٠٢٧). من أوروبا ننصح بـ MEA والخطوط التركية لموثوقيتها، إضافةً إلى Transavia وLufthansa وPegasus وSAS وTarom.",
+    p3_flights_body: "المطار الرئيسي هو مطار رفيق الحريري الدولي في بيروت (وهناك مطار في الشمال قيد التطوير قد يفيد المتجهين إلى البترون وجبيل إن افتُتح صيف ٢٠٢٧). من أوروبا ننصح بـ MEA والخطوط التركية لموثوقيتها، فالشركات الأوروبية أكثر عرضة لإلغاء الرحلات مقارنة بـ MEA والتركية، كما يمكن إلغاء تذاكر MEA مقابل رسوم بسيطة. خيارات أخرى: Transavia وLufthansa وPegasus وSAS وTarom.",
 
     p3_apps_title: "تطبيقات التاكسي والمواصلات",
     p3_apps_li1: "Allo Taxi (الأفضل): التطبيق الأكثر موثوقية. حمّلوه وأتمّوا تفعيل رسالة SMS قبل السفر.",
@@ -784,8 +760,8 @@ window.WEDDING_TRANSLATIONS = {
     p3_eat_c2_body: "مناقيش زعتر وجبنة ولحم بعجين، فلافل وشاورما (~٥ إلى ١٠ دولارات). للتحلية: بقلاوة، كنافة بالجبن على الفطور، وبوظة لبنانية.",
     p3_eat_c3_title: "النبيذ والعرق اللبناني",
     p3_eat_c3_body: "أكثر من ٥٠٠٠ سنة من صناعة النبيذ في البقاع (كسارة، كفريا، مسايا) وتلال البترون (مثل إكسير Ixsir). وجربوا العرق اللبناني مع الماء والثلج.",
-    p3_eat_c4_title: "الميزانية ونصيحة غذائية",
-    p3_eat_c4_body: "حوالي ١٠ دولارات يومياً للسندويشات، ٥٠ إلى ٦٠ دولاراً للمطاعم، أو ١٠٠ دولار كمعدل يومي. اختاروا الأماكن الموثوقة، واسألونا دائماً!",
+    p3_eat_c4_title: "الميزانية، المياه ونصيحة غذائية",
+    p3_eat_c4_body: "حوالي ١٠ دولارات يومياً للسندويشات، ٥٠ إلى ٦٠ دولاراً للمطاعم، أو ١٠٠ دولار كمعدل يومي. اختاروا الأماكن الموثوقة، واسألونا دائماً! ولا تشربوا أبداً مياه الصنبور ولا تستخدموها للشاي أو القهوة، واعتمدوا المياه المعبأة دائماً.",
 
     p3_exp_title: "أماكن للزيارة وبرامج مقترحة",
     p3_exp_sub: "جداول مقترحة تتمحور حول يوم الزفاف الخميس ١٥ تموز ولقاء الجمعة ١٦ تموز.",
@@ -807,7 +783,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_7d_d6: "اليوم ٦ (الأحد ١٨ تموز): مغارة جعيتا + حريصا من جونية، أو جولة نبيذ وغداء في البقاع.",
     itin_7d_d7: "اليوم ٧ (الإثنين ١٩ تموز): مقاهي بيروت، تسوّق وسهرة ختامية.",
 
-    itin_10d_d1: "الأيام ١ و ٢: بيروت (جولة سياحية في وسط المدينة، المتحف الوطني والسهر).",
+    itin_10d_d1: "الأيام ١ و ٢: بيروت (جولة سياحية في وسط المدينة، متحف سرسق والسهر).",
     itin_10d_d2: "اليوم ٣ (الأربعاء ١٤ تموز): مغارة جعيتا + حريصا + ميناء جبيل القديم.",
     itin_10d_d3: "اليوم ٤ (الخميس ١٥ تموز): يوم الزفاف!",
     itin_10d_d4: "اليوم ٥ (الجمعة ١٦ تموز): لقاء اليوم التالي ومساء هادئ.",
@@ -817,7 +793,7 @@ window.WEDDING_TRANSLATIONS = {
     itin_10d_d8: "الأيام ١٠ و ١١+: وادي قاديشا (أديرة اليونسكو والمشي في الطبيعة) أو الطيران الشراعي فوق جونية.",
 
     p3_hi_beirut_t: "أجمل ما في بيروت",
-    p3_hi_beirut_b: "المشي على الكورنيش، الجميزة ومار مخايل، جولة وسط المدينة التاريخية والمتحف الوطني.",
+    p3_hi_beirut_b: "المشي على الكورنيش، الجميزة ومار مخايل، جولة وسط المدينة التاريخية، وننصح بزيارة متحف سرسق بدل المتحف الوطني (مع غداء قريب في أم شريف حتى لو كانت أسعاره مرتفعة قليلاً).",
     p3_hi_coast_t: "الساحل الشمالي والمغاور",
     p3_hi_coast_b: "جبيل الأثرية، البترون الساحلية (الشواطئ ومصانع النبيذ مثل إكسير Ixsir)، مغارة جعيتا وتلفريك حريصا.",
     p3_hi_mtn_t: "الجبال والآثار والنبيذ",
@@ -828,6 +804,6 @@ window.WEDDING_TRANSLATIONS = {
     p3_contact_title: "تحتاجون نصيحة محلية، مطاعم غير سياحية أو معلومات السير؟",
     p3_contact_sub: "راسلونا مباشرةً على واتساب! يسعدنا مساعدتكم في السكن والمطاعم وأفضل أوقات التنقل.",
     p3_mario_note: "ماريو · اتصال وواتساب (+31 6 84 23 18 53)",
-    p3_sofia_note: "صوفيا · واتساب فقط (+31 6 11 03 87 71)"
+    p3_sofia_note: "صوفيا · اتصال وواتساب (+31 6 11 03 87 71)"
   }
 };
